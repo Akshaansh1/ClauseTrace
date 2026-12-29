@@ -46,6 +46,10 @@ Set `LLM_REQUESTS_PER_MINUTE` to match your account's limit.
 
 ## How it works
 
+![Workflow: a PDF is uploaded and split into chunks, the AI proposes a value and a quote for each field, code checks both, and a person reviews the result](docs/workflow.png)
+
+The same steps in short:
+
 ```
 PDF -> text by page -> chunks -> BM25 search finds likely chunks for each field
     -> LLM returns JSON (value, quote, chunk ID)
