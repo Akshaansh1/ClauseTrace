@@ -6,6 +6,7 @@ x-backend: &backend
   environment:
     DATABASE_URL: postgresql+psycopg://clausetrace:${POSTGRES_PASSWORD:-clausetrace}@db:5432/clausetrace
     COOKIE_SECURE: ${COOKIE_SECURE:-false}
+    SIGNUP_CODE: ${SIGNUP_CODE:-}
     LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
     LLM_REQUESTS_PER_MINUTE: ${LLM_REQUESTS_PER_MINUTE:-10}
     GEMINI_API_KEY: ${GEMINI_API_KEY:-}

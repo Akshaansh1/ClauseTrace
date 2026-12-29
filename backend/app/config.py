@@ -13,6 +13,8 @@ class Settings(BaseSettings):
     database_url: str = "postgresql+psycopg://clausetrace:clausetrace@localhost:5432/clausetrace"
     upload_dir: Path = Path("uploads")
     cookie_secure: bool = False  # set to true when the site is served over HTTPS
+    # When set, people need this code to create an account. When empty, anyone can.
+    signup_code: SecretStr = SecretStr("")
     llm_provider: Literal["gemini", "mistral"] = "gemini"
     llm_requests_per_minute: PositiveInt = 10
     # SecretStr prints as '**********', so a key cannot leak through a log or an error.

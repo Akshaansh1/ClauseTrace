@@ -18,6 +18,14 @@ class Credentials(BaseModel):
     password: SecretStr  # prints as '**********', so it cannot end up in a log
 
 
+class NewAccount(Credentials):
+    invite_code: SecretStr = SecretStr("")
+
+
+class SignUpRules(BaseModel):
+    invite_required: bool
+
+
 class UserOut(ApiModel):
     id: int
     email: str

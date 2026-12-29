@@ -76,8 +76,12 @@ export function signIn(email: string, password: string): Promise<User> {
   return postJson("/auth/signin", { email, password });
 }
 
-export function signUp(email: string, password: string): Promise<User> {
-  return postJson("/auth/signup", { email, password });
+export function signUp(email: string, password: string, inviteCode: string): Promise<User> {
+  return postJson("/auth/signup", { email, password, invite_code: inviteCode });
+}
+
+export async function isInviteRequired(): Promise<boolean> {
+  return (await request<{ invite_required: boolean }>("/auth/signup")).invite_required;
 }
 
 export function signOut(): Promise<null> {

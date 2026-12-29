@@ -4,9 +4,11 @@ from datetime import UTC, datetime, timedelta
 import pytest
 from conftest import ANNA, BEN, FakeLLM, post_raw
 from fastapi.testclient import TestClient
+from pydantic import SecretStr
 from sqlalchemy import select, update
 
 from app import auth
+from app.config import settings
 from app.db import SessionLocal
 from app.logs import JsonFormatter
 from app.main import app
@@ -171,3 +173,16 @@ def test_emails_and_passwords_are_not_logged(visitor):
     text = "".join(lines)
     assert "/auth/signin" in text
     assert BEN["email"] not in text and "password" not in text
+
+
+def test_sign_up_needs_the_invite_code_when_one_is_set(visitor, monkeypatch):
+    assert visitor.get("/auth/signup").json() == {"invite_required": False}
+    monkeypatch.setattr(settings, "signup_code", SecretStr("open sesame"))
+    assert visitor.get("/auth/signup").json() == {"invite_required": True}
+    for wrong in ({}, {"invite_code": ""}, {"invite_code": "guess"}, {"invite_code": "\ud800"}):
+        assert post_raw(visitor, "/auth/signup", BEN | wrong).status_code == 403
+    assert visitor.post("/auth/signin", json=BEN).status_code == 401  # no account was made
+    invited = BEN | {"invite_code": " open sesame "}
+    assert visitor.post("/auth/signup", json=invited).status_code == 201
+    visitor.cookies.clear()
+    assert visitor.post("/auth/signin", json=BEN).status_code == 200  # only needed once

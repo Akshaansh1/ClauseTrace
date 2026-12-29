@@ -44,6 +44,26 @@ Create an account on the first page. Each person sees only their own contracts.
 Requests are spaced out to respect the free tier, so one contract takes about 30 seconds or longer.
 Set `LLM_REQUESTS_PER_MINUTE` to match your account's limit.
 
+## Put it online
+
+This uses the free plans of [Neon](https://neon.com) (database) and [Render](https://render.com)
+(everything else). [render.yaml](render.yaml) holds the settings, and the main [Dockerfile](Dockerfile)
+puts the website and the API in one container.
+
+1. In Neon, create a project in the Singapore region. Copy its **direct** connection string, with
+   connection pooling switched off.
+2. In Render, choose **New > Blueprint** and select this repository. Paste the connection string as
+   `DATABASE_URL`, and your key as `GEMINI_API_KEY`.
+3. When it is live, copy `SIGNUP_CODE` from the service's **Environment** page. People need this invite
+   code to create an account.
+
+After that, every push to `main` is deployed once CI has passed. To use another region, change it in
+both Neon and `render.yaml`.
+
+**Limits of the free plan:** the site sleeps after 15 minutes without visitors, and the next visit takes
+about a minute. Uploaded PDF files are lost when it sleeps. The app does not need them again: the
+contract's text and the results are in the database.
+
 ## How it works
 
 ![Workflow: a PDF is uploaded and split into chunks, the AI proposes a value and a quote for each field, code checks both, and a person reviews the result](docs/workflow.png)
@@ -76,6 +96,7 @@ The specification leaves accounts out of version 1. They were added later, on re
 | Passwords | Hashed with Argon2id and a new random salt for each one, in `services/passwords.py`. The password itself is never stored or logged |
 | Sessions | A random token in a cookie that page scripts cannot read. The database holds only a hash of it. It lasts 7 days, or until sign-out |
 | Privacy | Every query checks the owner. Someone else's contract looks the same as one that does not exist |
+| Invites | When `SIGNUP_CODE` is set, people need that code to create an account |
 | Guessing | After 5 wrong passwords for an email, sign-in for it is blocked for 15 minutes |
 | Other websites | Their requests are refused, using `SameSite` cookies and the `Sec-Fetch-Site` header |
 
@@ -167,7 +188,7 @@ pytest
 ```
 
 The tests use a fake LLM, so they need no API key. On every push, GitHub Actions runs the linter and
-the tests, builds both images and scans them for known security problems. On `main` it also publishes
+the tests, builds the images and scans them for known security problems. On `main` it also publishes
 them, tagged with the commit ID.
 
 ## Limitations

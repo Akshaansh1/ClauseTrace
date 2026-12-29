@@ -1,20 +1,29 @@
 import re
+import secrets
 
 from fastapi import APIRouter, HTTPException, Response
 from sqlalchemy import func, select, update
 from sqlalchemy.exc import IntegrityError
 
 from app.auth import CurrentUser, TokenCookie, end_session, failed_sign_ins, start_session
+from app.config import settings
 from app.db import SessionDep
 from app.models import Document, User
-from app.schemas import Credentials, UserOut
+from app.schemas import Credentials, NewAccount, SignUpRules, UserOut
 from app.services.passwords import MAX_LENGTH, MIN_LENGTH, hash_password, password_matches
 
 router = APIRouter(prefix="/auth")
 
 
+@router.get("/signup")
+def sign_up_rules() -> SignUpRules:
+    return SignUpRules(invite_required=bool(settings.signup_code.get_secret_value()))
+
+
 @router.post("/signup", status_code=201)
-def sign_up(body: Credentials, session: SessionDep, response: Response) -> UserOut:
+def sign_up(body: NewAccount, session: SessionDep, response: Response) -> UserOut:
+    if not _invited(body.invite_code.get_secret_value()):
+        raise HTTPException(403, "The invite code is wrong.")
     email = _clean_email(body.email)
     if email is None:
         raise HTTPException(422, "Enter a valid email address.")
@@ -60,6 +69,14 @@ def sign_out(session: SessionDep, response: Response, token: TokenCookie = None)
 @router.get("/me")
 def me(user: CurrentUser) -> UserOut:
     return UserOut.model_validate(user)
+
+
+def _invited(code: str) -> bool:
+    expected = settings.signup_code.get_secret_value()
+    # Compared in constant time, so the response time does not reveal how much of it was right.
+    return not expected or secrets.compare_digest(
+        code.strip().encode(errors="replace"), expected.encode()
+    )
 
 
 def _clean_email(text: str) -> str | None:

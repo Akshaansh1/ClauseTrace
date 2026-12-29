@@ -21,6 +21,7 @@ os.environ["DATABASE_URL"] = TEST_DATABASE_URL
 os.environ["UPLOAD_DIR"] = tempfile.mkdtemp(prefix="clausetrace-test-")
 os.environ["GEMINI_API_KEY"] = ""
 os.environ["MISTRAL_API_KEY"] = ""
+os.environ["SIGNUP_CODE"] = ""
 
 from alembic import command  # noqa: E402
 from alembic.config import Config  # noqa: E402

@@ -69,6 +69,8 @@ jobs:
             folder: backend
           - name: web
             folder: frontend
+          - name: site # both in one, for Render
+            folder: .
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Name the image after the commit

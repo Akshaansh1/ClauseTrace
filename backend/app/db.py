@@ -12,7 +12,7 @@ from app.config import settings
 engine = create_engine(
     settings.database_url,
     pool_pre_ping=True,  # replace connections that died while the database restarted
-    connect_args={"connect_timeout": 3},  # so /ready answers quickly when the database is down
+    connect_args={"connect_timeout": 10},  # a sleeping Neon database needs seconds to wake
     hide_parameters=True,  # keep contract text out of database error messages
 )
 SessionLocal = sessionmaker(engine, expire_on_commit=False)

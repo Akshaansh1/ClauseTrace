@@ -1,5 +1,5 @@
-import { type FormEvent, useState } from "react";
-import { messageOf, signIn, signUp, type User } from "../api";
+import { type FormEvent, useEffect, useState } from "react";
+import { isInviteRequired, messageOf, signIn, signUp, type User } from "../api";
 
 const MIN_PASSWORD = 10; // the API checks this too
 
@@ -7,16 +7,23 @@ export function SignInPage({ onSignedIn }: { onSignedIn: (user: User) => void })
   const [isNew, setIsNew] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [needsCode, setNeedsCode] = useState(false);
+  const [code, setCode] = useState("");
   const [visible, setVisible] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+
+  useEffect(() => {
+    // If this fails, show the field: an unnecessary code does no harm.
+    isInviteRequired().then(setNeedsCode, () => setNeedsCode(true));
+  }, []);
 
   async function submit(event: FormEvent) {
     event.preventDefault();
     setBusy(true);
     setError("");
     try {
-      onSignedIn(await (isNew ? signUp : signIn)(email, password));
+      onSignedIn(await (isNew ? signUp(email, password, code) : signIn(email, password)));
     } catch (reason) {
       setError(messageOf(reason));
       setBusy(false);
@@ -76,6 +83,21 @@ export function SignInPage({ onSignedIn }: { onSignedIn: (user: User) => void })
             Show password
           </label>
         </div>
+        {isNew && needsCode && (
+          <div className="input">
+            <label htmlFor="invite-code">Invite code</label>
+            <input
+              id="invite-code"
+              autoComplete="off"
+              aria-describedby="invite-help"
+              value={code}
+              onChange={(event) => setCode(event.target.value)}
+            />
+            <p id="invite-help" className="hint">
+              Ask the person who runs this site for one.
+            </p>
+          </div>
+        )}
         {error && <p className="error" role="alert">{error}</p>}
         <button type="submit" className="primary large" disabled={busy}>
           {busy ? "One moment…" : isNew ? "Create account" : "Sign in"}

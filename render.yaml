@@ -1,0 +1,24 @@
+# Free hosting on Render, with the database on Neon. See "Put it online" in README.md.
+
+services:
+  - type: web
+    name: clausetrace
+    runtime: docker
+    plan: free
+    region: singapore # keep this close to the Neon database
+    healthCheckPath: /api/health # not /ready: that would keep waking the database
+    autoDeployTrigger: checksPass # deploy main only after CI has passed
+    envVars:
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: SIGNUP_CODE # copy it from the Environment page, and give it to people you invite
+        generateValue: true
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: LLM_REQUESTS_PER_MINUTE
+        value: "10"
+      # Render asks for these two when you create the service. They are never stored in Git.
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

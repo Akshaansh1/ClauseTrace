@@ -1,0 +1,11 @@
+# Send only what the Dockerfile copies. This also keeps .env out of the image.
+*
+!backend/requirements.txt
+!backend/alembic.ini
+!backend/alembic
+!backend/app
+!frontend
+frontend/node_modules
+frontend/dist
+**/__pycache__
+**/.env*
