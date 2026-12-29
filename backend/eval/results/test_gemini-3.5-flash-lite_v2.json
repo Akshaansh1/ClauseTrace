@@ -1,0 +1,1530 @@
+{
+  "split": "test",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v2",
+  "run_at": "2026-12-29T16:30:58+00:00",
+  "contracts": [
+    "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+    "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+    "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+    "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement",
+    "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+    "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+    "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+    "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+    "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-",
+    "NUVEEN - REMARKETING AGREEMENT",
+    "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+    "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2",
+    "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement",
+    "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+    "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+    "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+    "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+    "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT",
+    "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+    "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2"
+  ],
+  "summary": [
+    "| Field | Accuracy | Verified accuracy | Review rate | Missed clauses |",
+    "|---|---|---|---|---|",
+    "| parties | 12/20 (60%) | 12/19 (63%) | 0/20 (0%) | 1/20 (5%) |",
+    "| agreement_date | 18/20 (90%) | 14/16 (88%) | 2/20 (10%) | 1/18 (6%) |",
+    "| effective_date | 15/20 (75%) | 12/17 (71%) | 1/20 (5%) | 0/14 (0%) |",
+    "| governing_law | 17/20 (85%) | 12/14 (86%) | 1/20 (5%) | 1/15 (7%) |",
+    "| liability_cap | 17/20 (85%) | 6/6 (100%) | 0/20 (0%) | 3/9 (33%) |",
+    "| **all fields** | 79/100 (79%) | 56/72 (78%) | 4/100 (4%) | 6/76 (8%) |"
+  ],
+  "rows": [
+    {
+      "contract": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "[ * * * ]",
+        "TELCOSTAR PTE, LTD.",
+        "Ability Computer & Software Industries Ltd"
+      ],
+      "quote": "This Services Agreement (this “Agreement”) is entered into on October 1, 2019 and is made effective as of November 1, 2019 (the\n“Effective Date”), by and between [ * * * ] (the “Provider”), and TELCOSTAR PTE, LTD., a company organized and existing under the laws of\nSingapore and Ability Computer & Software Industries Ltd, a company organized and existing under the laws of the State of Israel (each and both\nof them “Recipient”).",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "[ * * * ] (\"Provider\"); TELCOSTAR PTE, LTD.; Ability Computer & Software Industries Ltd; TELCOSTAR PTE, LTD. and Ability Computer & Software Industries Ltd (each and both of them \"Recipient\"); Each of the foregoing parties is referred to herein as a “Party” and together as the “Parties”.",
+      "label_clauses": [
+        "\"Provider\"",
+        "TELCOSTAR PTE, LTD.",
+        "Each of the foregoing parties is referred to herein as a \"Party\" and together as the \"Parties\".",
+        "Recipient\"",
+        "each and both of them \"Recipient\"",
+        "Ability Computer & Software Industries Ltd"
+      ]
+    },
+    {
+      "contract": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2019-10-01",
+      "quote": "This Services Agreement (this “Agreement”) is entered into on October 1, 2019 and is made effective as of November 1, 2019 (the",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "10/1/19",
+      "label_clauses": [
+        "October 1, 2019"
+      ]
+    },
+    {
+      "contract": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2019-11-01",
+      "quote": "This Services Agreement (this “Agreement”) is entered into on October 1, 2019 and is made effective as of November 1, 2019 (the\n“Effective Date”), by and between [ * * * ] (the “Provider”), and TELCOSTAR PTE, LTD., a company organized and existing under the laws of\nSingapore and Ability Computer & Software Industries Ltd, a company organized and existing under the laws of the State of Israel (each and both\nof them “Recipient”).",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "11/1/19",
+      "label_clauses": [
+        "November 1, 2019"
+      ]
+    },
+    {
+      "contract": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "State of Israel",
+      "quote": "This Agreement and any claim, controversy or dispute arising out of or related to this Agreement, any of the\ntransactions contemplated hereby and/or the interpretation and enforcement of the rights and duties of the Parties, whether arising in contract, tort,\nequity or otherwise, shall be governed by and construed in accordance with the domestic laws of the State of Israel",
+      "page": 8,
+      "reason": null,
+      "correct": true,
+      "label": "Israel",
+      "label_clauses": [
+        "This Agreement and any claim, controversy or dispute arising out of or related to this Agreement, any of the transactions contemplated hereby and/or the interpretation and enforcement of the rights and duties of the Parties, whether arising in contract, tort, equity or otherwise, shall be governed by and construed in accordance with the domestic laws of the State of Israel (including in respect of the statute of limitations or other limitations period applicable to any such claim, controversy or dispute), without giving effect to any choice or conflict of law provision or rule (whether of the State of Israel or any other jurisdiction) that would cause the application of the laws of any jurisdiction other than the State of Israel."
+      ]
+    },
+    {
+      "contract": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "National CineMedia, LLC",
+        "Digital Cinema Destinations Corp."
+      ],
+      "quote": "THIS NETWORK AFFILIATE AGREEMENT (this “Agreement”) is made as of this 14th day of March, 2011 by and between National CineMedia, \nLLC, a Delaware limited liability company (“NCM”), and Digital Cinema Destinations Corp., a Delaware corporation (“Network Affiliate” and with \nNCM, each a “Party” and collectively, the “Parties”).",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "National CineMedia, LLC (“NCM”); Digital Cinema Destinations Corp.; “Network Affiliate” and with NCM, \"Party\" and collectively, the \"Parties\"",
+      "label_clauses": [
+        "Digital Cinema Destinations Corp.",
+        "\"Network Affiliate\" and with  NCM, each a \"Party\" and collectively, the \"Parties\"",
+        "NCM",
+        "National CineMedia, LLC"
+      ]
+    },
+    {
+      "contract": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2011-03-14",
+      "quote": "THIS NETWORK AFFILIATE AGREEMENT (this “Agreement”) is made as of this 14th day of March, 2011 by and between National CineMedia, \nLLC, a Delaware limited liability company (“NCM”), and Digital Cinema Destinations Corp., a Delaware corporation (“Network Affiliate” and with \nNCM, each a “Party” and collectively, the “Parties”).",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "3/14/11",
+      "label_clauses": [
+        "14th day of March, 2011"
+      ]
+    },
+    {
+      "contract": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2011-03-14",
+      "quote": "THIS NETWORK AFFILIATE AGREEMENT (this “Agreement”) is made as of this 14th day of March, 2011 by and between National CineMedia, \nLLC, a Delaware limited liability company (“NCM”), and Digital Cinema Destinations Corp., a Delaware corporation (“Network Affiliate” and with \nNCM, each a “Party” and collectively, the “Parties”).",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "[]/[]/[]",
+      "label_clauses": [
+        "The Parties contemplate that the Effective Date will be on or about __________________________."
+      ]
+    },
+    {
+      "contract": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Delaware",
+      "quote": "This Agreement shall be binding on the Parties as of the date hereof and is to be construed in accordance with and governed by the internal laws of the State of Delaware without giving effect to any choice of law rule that would cause the application of the laws of any jurisdiction other than the internal laws of the State of Delaware to the rights and duties of the Parties.",
+      "page": 30,
+      "reason": null,
+      "correct": true,
+      "label": "Delaware",
+      "label_clauses": [
+        "This Agreement shall be binding on the Parties as of the date hereof and is to be construed in accordance  with and governed by the internal laws of the State of Delaware without giving effect to any choice of law rule that would cause the application of  the laws of any jurisdiction other than the internal laws of the State of Delaware to the rights and duties of the Parties."
+      ]
+    },
+    {
+      "contract": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "EXCEPT IN CONNECTION WITH A BREACH OF ARTICLE XIV HEREUNDER, AND WITH THE EXCEPTION OF THE INDEMNIFICATION OBLIGATIONS OF THE PARTIES UNDER ARTICLE X, THE AGGREGATE TOTAL LIABILITY OF EITHER PARTY TO THE OTHER PARTY AND TO ALL OTHER PERSONS AND ENTITIES UNDER THIS AGREEMENT SHALL UNDER NO CIRCUMSTANCES EXCEED THE AMOUNT OF THE NET REVENUE RECEIVED BY NCM PURSUANT TO SECTION 7.2 OF THIS AGREEMENT DURING THE FIVE (5) YEAR PERIOD PRECEDING SUCH LIABILITY, LESS IN ANY CASE THE AGGREGATE OF ANY AMOUNTS PAID BY NCM HEREUNDER ON ACCOUNT OF PREVIOUS EVENTS OF LIABILITY.",
+      "quote": "EXCEPT IN CONNECTION WITH A BREACH OF ARTICLE XIV HEREUNDER, AND WITH THE EXCEPTION OF THE INDEMNIFICATION OBLIGATIONS OF THE PARTIES UNDER ARTICLE X, THE AGGREGATE TOTAL LIABILITY OF EITHER PARTY TO THE OTHER PARTY AND TO ALL OTHER PERSONS AND ENTITIES UNDER THIS AGREEMENT SHALL UNDER NO CIRCUMSTANCES EXCEED THE AMOUNT OF THE NET REVENUE RECEIVED BY NCM PURSUANT TO SECTION 7.2 OF THIS AGREEMENT DURING THE FIVE (5) YEAR PERIOD PRECEDING SUCH LIABILITY, LESS IN ANY CASE THE AGGREGATE OF ANY AMOUNTS PAID BY NCM HEREUNDER ON ACCOUNT OF PREVIOUS EVENTS OF LIABILITY.",
+      "page": 25,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "EXCEPT IN CONNECTION WITH A BREACH OF ARTICLE XIV HEREUNDER, AND WITH THE EXCEPTION OF THE  INDEMNIFICATION OBLIGATIONS OF THE PARTIES UNDER ARTICLE X, THE AGGREGATE TOTAL LIABILITY OF EITHER PARTY TO  THE OTHER PARTY AND TO ALL OTHER PERSONS AND ENTITIES UNDER THIS AGREEMENT SHALL UNDER NO CIRCUMSTANCES  EXCEED THE AMOUNT OF THE NET REVENUE RECEIVED BY NCM PURSUANT TO SECTION 7.2 OF THIS AGREEMENT DURING THE FIVE  (5) YEAR PERIOD PRECEDING SUCH LIABILITY, LESS IN ANY CASE THE AGGREGATE OF ANY AMOUNTS PAID BY NCM HEREUNDER  ON ACCOUNT OF PREVIOUS EVENTS OF LIABILITY.",
+        "EXCEPT IN CONNECTION WITH A BREACH OF ARTICLE XIII OF THIS AGREEMENT AND WITH THE EXCEPTION OF  THE INDEMNIFICATION OBLIGATIONS OF THE PARTIES UNDER ARTICLE X, IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE  OTHER PARTY OR ANY OTHER PERSON OR ENTITY FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, PUNITIVE,  EXEMPLARY, OR EXTRA-CONTRACTUAL DAMAGES OF ANY KIND WHATSOEVER ARISING FROM OR CONNECTED WITH THIS  AGREEMENT, INCLUDING, BUT NOT LIMITED TO, LOST PROFITS, LOST REVENUES, OR LOSS OF BUSINESS, REGARDLESS OF LEGAL  THEORY, WHETHER OR NOT FORESEEABLE, EVEN IF EITHER PARTY HERETO HAS BEEN ADVISED OF THE POSSIBILITY OR  PROBABILITY OF SUCH DAMAGES AND EVEN IF THE REMEDIES OTHERWISE PROVIDED BY THIS AGREEMENT FAIL OF THEIR  ESSENTIAL PURPOSE.",
+        "The obligations under this Section 10.3 state the  entire liability of NCM and are Network Affiliate's sole and exclusive remedies, with respect to intellectual property infringement."
+      ]
+    },
+    {
+      "contract": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Bravatek Technologies, Inc.",
+        "Fazync LLC"
+      ],
+      "quote": "Bravatek Technologies, Inc.\nFazync LLC",
+      "page": 5,
+      "reason": null,
+      "correct": false,
+      "label": "Bravatek Solutions, Inc. (\"Bravatek\"); Fazync LLC (\"Fazync\")",
+      "label_clauses": [
+        "Bravatek Solutions, Inc.",
+        "Bravatek",
+        "Fazync",
+        "Fazync LLC"
+      ]
+    },
+    {
+      "contract": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2018-01-10",
+      "quote": "This agreement is made and entered into this 10th day of January, 2018 by and between Bravatek Solutions, Inc., a corporation organized under the",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "1/10/18",
+      "label_clauses": [
+        "10th day of January, 2018"
+      ]
+    },
+    {
+      "contract": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2018-01-10",
+      "quote": "This agreement is made and entered into this 10th day of January, 2018 by and between Bravatek Solutions, Inc., a corporation organized under the",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "1/10/18",
+      "label_clauses": [
+        "10th day of January, 2018"
+      ]
+    },
+    {
+      "contract": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Texas",
+      "quote": "This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas.",
+      "page": 4,
+      "reason": null,
+      "correct": true,
+      "label": "Texas",
+      "label_clauses": [
+        "This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas."
+      ]
+    },
+    {
+      "contract": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Sunwai Technology",
+        "iMine Corporation"
+      ],
+      "quote": "Sunwai Technology\niMine Corporation",
+      "page": 9,
+      "reason": null,
+      "correct": true,
+      "label": "iMine Corporation (\"JRVS\"); SUNWAI Technology (\"Distributor\")",
+      "label_clauses": [
+        "SUNWAI Technology",
+        "Distributor",
+        "iMine Corporation",
+        "JRVS"
+      ]
+    },
+    {
+      "contract": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2018-07-19",
+      "quote": "This Non-Exclusive Distributor Agreement (the “Agreement”) is made and entered into as of this 19th day of July 2018, by",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "7/19/18",
+      "label_clauses": [
+        "19th day of July 2018"
+      ]
+    },
+    {
+      "contract": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2018-07-19",
+      "quote": "This Non-Exclusive Distributor Agreement (the “Agreement”) is made and entered into as of this 19th day of July 2018, by",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "7/19/18",
+      "label_clauses": [
+        "This Agreement shall become effective upon the date first written above and shall remain in full force and effect for a period of two years (2), unless earlier terminated pursuant to the provisions in this Agreement."
+      ]
+    },
+    {
+      "contract": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Indiana",
+      "quote": "This Agreement shall be governed by and construed pursuant to the laws of the State of Indiana, U.S.A., without reference to principals of conflicts of laws.",
+      "page": 8,
+      "reason": null,
+      "correct": true,
+      "label": "Indiana",
+      "label_clauses": [
+        "This Agreement shall be governed by and construed pursuant to the laws of the State of Indiana, U.S.A., without reference to principals of conflicts of laws."
+      ]
+    },
+    {
+      "contract": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "IN NO EVENT SHALL JRVS’S LIABILITY ARISING OUT OF THIS AGREEMENT EXCEED THE AMOUNT RECEIVED BY JRVS FROM THE DISTRIBUTOR HEREUNDER FOR THE PRODUCT GIVING RISE TO THE LIABILITY.",
+      "quote": "IN NO EVENT SHALL JRVS’S LIABILITY ARISING OUT OF THIS AGREEMENT EXCEED THE AMOUNT RECEIVED BY JRVS FROM THE DISTRIBUTOR HEREUNDER FOR THE PRODUCT GIVING RISE TO THE LIABILITY.",
+      "page": 7,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "NO ACTIONS, REGARDLESS OF FORM, ARISING OUT OF THIS AGREEMENT, MAY BE BROUGHT BY DISTRIBUTOR MORE THAN ONE (1) YEAR AFTER THE CAUSE OF ACTION HAS ARISEN.",
+        "IN NO EVENT SHALL JRVS BE LIABLE FOR COSTS OF PROCUREMENT OF SUBSTITUTE PRODUCTS OR SERVICES, LOST PROFITS OR ANY CONSEQUENTIAL, SPECIAL, INCIDENTAL, OR INDIRECT DAMAGES, HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY (INCLUDING NEGLIGENCE OR STRICT LIABILITY), ARISING OUT OF THIS AGREEMENT.",
+        "In the event of termination by either party in accordance with any of the provisions of this Agreement, neither party shall be liable to the other, because of such termination, for compensation, reimbursement or damages on account of the loss of prospective profits or anticipated sales or on account of expenditures, inventory, investments, leases or commitments in connection with the business or goodwill of either party.",
+        "IN NO EVENT SHALL JRVS'S LIABILITY ARISING OUT OF THIS AGREEMENT EXCEED THE AMOUNT RECEIVED BY JRVS FROM THE DISTRIBUTOR HEREUNDER FOR THE PRODUCT GIVING RISE TO THE LIABILITY."
+      ]
+    },
+    {
+      "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "American Express Incentive Services, L.L.C.",
+        "Schoolpop, Inc."
+      ],
+      "quote": "American Express Incentive Services, L.L.C., a Missouri limited liability company (\"AEIS\"), and its Reseller, Schoolpop, Inc., a Delaware corporation (\"Schoolpop\").",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "American Express Incentive Services, L.L.C. (\"AEIS\"); Schoolpop, Inc. (\"Schoolpop\")",
+      "label_clauses": [
+        "AEIS",
+        "American Express Incentive Services, L.L.C.",
+        "Schoolpop, Inc.",
+        "Schoolpop"
+      ]
+    },
+    {
+      "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+      "field": "agreement_date",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2004-08-01",
+      "quote": "This Agreement is effective as of August 1, 2004, (the \"Effective Date\") and shall terminate on July 31, 2009, (the \"Termination Date\") unless earlier terminated or extended as provided for herein.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "8/1/04",
+      "label_clauses": [
+        "This Agreement is effective as of August 1, 2004, (the \"Effective Date\") and shall terminate on July 31, 2009, (the \"Termination Date\") unless earlier terminated or extended as provided for herein."
+      ]
+    },
+    {
+      "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Missouri",
+      "quote": "This Agreement shall be subject to and governed by the laws of the\n         State of Missouri, USA.",
+      "page": 16,
+      "reason": null,
+      "correct": true,
+      "label": "Missouri",
+      "label_clauses": [
+        "This Agreement shall be deemed to have been made and executed                   in the State of Missouri and any dispute arising thereunder                   shall be resolved in accordance with the laws of the State of                   Missouri, without reference to its rules governing conflicts                   of law.",
+        "This Agreement shall be subject to and governed by the laws of the          State of Missouri, USA."
+      ]
+    },
+    {
+      "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "Notwithstanding anything contained herein to the contrary, the cumulative liability of the parties to one another for any claims, liabilities, losses, damages or expenses, direct or indirect, arising out of or related to this Agreement shall not exceed the lesser of $50,000 or (not including other funding amounts such as the Point value of Cards) or the amount paid by Schoolpop to AEIS for the immediately preceding twelve (12) months provided, however, that in no event shall this limitation of liability apply to any claims, liabilities, losses, damages, or expenses, direct or indirect, arising out of or related to this Agreement brought by the actions of Schoolpop pursuant to paragraphs 4(e), 4(i), 4(k), 4(p), 5(a), 5(b), 6(b), 7(a), 7(d), 14(d.iii), 9(f) and Sections 2, 3 11, 12, and 13, and Exhibit 1 of this Agreement.",
+      "quote": "Notwithstanding anything contained herein to the contrary, the cumulative liability of the parties to one another for any claims, liabilities, losses, damages or expenses, direct or indirect, arising out of or related to this Agreement shall not exceed the lesser of $50,000 or (not including other funding amounts such as the Point value of Cards) or the amount paid by Schoolpop to AEIS for the immediately preceding twelve (12) months provided, however, that in no event shall this limitation of liability apply to any claims, liabilities, losses, damages, or expenses, direct or indirect, arising out of or related to this Agreement brought by the actions of Schoolpop pursuant to paragraphs 4(e), 4(i), 4(k), 4(p), 5(a), 5(b), 6(b), 7(a), 7(d), 14(d.iii), 9(f) and Sections 2, 3 11, 12, and 13, and Exhibit 1 of this Agreement.",
+      "page": 12,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "Notwithstanding anything contained herein to the contrary, the                   cumulative liability of the parties to one another for any                   claims, liabilities, losses, damages or expenses, direct or                   indirect, arising out of or related to this Agreement shall                   not exceed the lesser of $50,000 or (not including other                   funding amounts such as the Point value of Cards) or the                   amount paid by Schoolpop to AEIS for the immediately preceding                   twelve (12) months provided, however, that in no event shall                   this limitation of liability apply to any claims, liabilities,                   losses, damages, or expenses, direct or indirect, arising out                   of or related to this Agreement brought by the actions of                   Schoolpop pursuant to paragraphs 4(e), 4(i), 4(k), 4(p), 5(a),                   5(b), 6(b), 7(a), 7(d), 14(d.iii), 9(f) and Sections 2, 3 11,                   12, and 13, and Exhibit 1 of this Agreement. In no event shall\n\n\n\n\n\neither party be liable to the other, under any theory, for                   lost profits, exemplary, punitive, special incidental,                   indirect, or consequential damages."
+      ]
+    },
+    {
+      "contract": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Marathon Pipe Line LLC",
+        "Marathon Petroleum Company LP"
+      ],
+      "quote": "MARATHON PIPE LINE LLC\nBy:\n/s/ Craig Pierson 6/11/15\nName:\nCraig Pierson\nTitle:\nPresident\nMARATHON PETROLEUM COMPANY LP\nBy:\nMPC Investment LLC, its General Partner\nBy:\n/s/ C. M. Palmer 4/13/15\nName:\nC. Michael Palmer\nTitle:\nSr. Vice President, Supply Distribution & Planning",
+      "page": 17,
+      "reason": null,
+      "correct": true,
+      "label": "Marathon Petroleum Company LP (\"Shipper\"); Marathon Pipe Line LLC (\"MPL\"); Marathon Petroleum Company LP and Marathon Pipe Line LLC (jointly as \"Parties\" and individually as a \"Party\")",
+      "label_clauses": [
+        "Shipper",
+        "Marathon Pipe Line LLC",
+        "MPL",
+        "both referred to jointly as the \"Parties\" and each individually as a \"Party\".",
+        "Marathon Petroleum Company LP"
+      ]
+    },
+    {
+      "contract": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2015-06-11",
+      "quote": "THIS TRANSPORTATION SERVICES AGREEMENT (this “Agreement”) is dated as of June 11, 2015, by and between Marathon Petroleum",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "6/11/15",
+      "label_clauses": [
+        "June 11, 2015,"
+      ]
+    },
+    {
+      "contract": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2015-06-11",
+      "quote": "This Agreement is effective June 11, 2015 (the “Effective Date”).",
+      "page": 4,
+      "reason": null,
+      "correct": true,
+      "label": "6/11/15",
+      "label_clauses": [
+        "June 11, 2015"
+      ]
+    },
+    {
+      "contract": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Ohio",
+      "quote": "This Agreement shall be construed and interpreted in accordance with the laws of the State of Ohio, without recourse to any principles of law governing",
+      "page": 14,
+      "reason": null,
+      "correct": true,
+      "label": "Ohio",
+      "label_clauses": [
+        "This Agreement shall be construed and interpreted in accordance with the laws of the State of Ohio, without recourse to any principles of law governing conflicts of law, which might otherwise be applicable."
+      ]
+    },
+    {
+      "contract": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "Except as otherwise provided in Section 10.5, in the event of any breach of a term or condition of this Agreement by either Party, the other Party’s remedy shall be limited to the direct damages caused thereby and in no event shall a Party be liable to the other Party for any consequential, indirect, pecuniary, punitive, or economic damages, howsoever caused.",
+      "quote": "Except as otherwise provided in Section 10.5, in the event of any breach of a term or condition of this Agreement by either Party, the other Party’s remedy shall be limited to the direct damages caused thereby and in no event shall a Party be liable to the other Party for any consequential, indirect, pecuniary, punitive, or economic damages, howsoever caused.",
+      "page": 12,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "Except as otherwise provided in Section 10.5, in the event of any breach of a term or condition of this Agreement by either Party, the other Party's remedy shall be limited to the direct damages caused thereby and in no event shall a Party be liable to the other Party for any consequential, indirect, pecuniary, punitive, or economic damages, howsoever caused."
+      ]
+    },
+    {
+      "contract": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Magenta Therapeutics, Inc.",
+        "Bachem Americas, Inc."
+      ],
+      "quote": "This Master Development and Manufacturing Agreement (including all appendices hereto, this “Agreement”) is entered into as of February\n13, 2018 (the “Effective Date”) by and between Magenta Therapeutics, Inc., a Delaware corporation having offices at 50 Hampshire Street, 8th Floor,\nCambridge, MA 02139 (“Magenta”), and Bachem Americas, Inc., a California corporation, having offices at 3132 Kashiwa Street, Torrance, CA 90505\n(“Bachem”).",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "Magenta Therapeutics, Inc. (\"Magenta\"); Bachem Americas, Inc. (\"Bachem\") (individually as a “Party” or collectively as the “Parties”)",
+      "label_clauses": [
+        "Bachem",
+        "Magenta",
+        "Magenta and Bachem may be referred to individually as a \"Party\" or collectively as the \"Parties.\"",
+        "Bachem Americas, Inc.",
+        "Magenta Therapeutics, Inc."
+      ]
+    },
+    {
+      "contract": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2018-02-13",
+      "quote": "This Master Development and Manufacturing Agreement (including all appendices hereto, this “Agreement”) is entered into as of February\n13, 2018 (the “Effective Date”) by and between Magenta Therapeutics, Inc., a Delaware corporation having offices at 50 Hampshire Street, 8th Floor,\nCambridge, MA 02139 (“Magenta”), and Bachem Americas, Inc., a California corporation, having offices at 3132 Kashiwa Street, Torrance, CA 90505\n(“Bachem”).",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "2/13/18",
+      "label_clauses": [
+        "February 13, 2018"
+      ]
+    },
+    {
+      "contract": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2018-02-13",
+      "quote": "This Master Development and Manufacturing Agreement (including all appendices hereto, this “Agreement”) is entered into as of February\n13, 2018 (the “Effective Date”) by and between Magenta Therapeutics, Inc., a Delaware corporation having offices at 50 Hampshire Street, 8th Floor,\nCambridge, MA 02139 (“Magenta”), and Bachem Americas, Inc., a California corporation, having offices at 3132 Kashiwa Street, Torrance, CA 90505\n(“Bachem”).",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "2/13/18",
+      "label_clauses": [
+        "February 13, 2018"
+      ]
+    },
+    {
+      "contract": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "New York",
+      "quote": "This Agreement will be construed and interpreted and its performance governed by the laws of the State of New York, without giving effect to its conflict of laws principles.",
+      "page": 19,
+      "reason": null,
+      "correct": true,
+      "label": "New York",
+      "label_clauses": [
+        "This Agreement will be construed and interpreted and its performance governed by the laws of the State of New York, without giving effect to its conflict of laws principles."
+      ]
+    },
+    {
+      "contract": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "CONTRACT LAW, TORTS OR ANY OTHER AREA OF LAW SHALL BE LIMITED TO THE AMOUNT [***].",
+      "quote": "CONTRACT LAW, TORTS OR ANY OTHER AREA OF LAW SHALL BE LIMITED TO THE AMOUNT [***].",
+      "page": 17,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "NEITHER PARTY SHALL BE LIABLE, WHETHER BASED ON CONTRACT LAW, TORTS OR ANY OTHER AREA OF LAW, FOR ANY INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF OR IN ANY WAY RELATED TO THIS AGREEMENT OR ITS PERFORMANCE AND THE MAXIMUM TOTAL LIABILITY OF EITHER PARTY WHETHER BASED ON<omitted>CONFIDENTIAL TREATMENT REQUESTED. INFORMATION FOR WHICH CONFIDENTIAL TREATMENT HAS BEEN REQUESTED IS OMITTED AND MARKED WITH \"[***]\". AN UNREDACTED VERSION OF THE DOCUMENT HAS ALSO BEEN FURNISHED SEPARATELY TO THE SECURITIES AND EXCHANGE COMMISSION AS REQUIRED BY RULE 406 UNDER THE SECURITIES ACT OF 1933, AS AMENDED. CONTRACT LAW, TORTS OR ANY OTHER AREA OF LAW SHALL BE LIMITED TO THE AMOUNT [***]."
+      ]
+    },
+    {
+      "contract": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "JOHNSON MATTHEY CATALOG COMPANY, INC.",
+        "Nanophase Technologies Corporation"
+      ],
+      "quote": "THIS AGREEMENT, dated as of October 24, 2005 is between JOHNSON MATTHEY CATALOG COMPANY, INC., a Delaware corporation, d/b/a\nALFA AESAR (hereinafter referred to as “ALFA AESAR”), having a mailing address of 30 Bond Street, Ward Hill, MA 01835-8099 and Nanophase\nTechnologies Corporation, a Delaware corporation (“NTC”), having its principal offices at 1319 Marquette Drive, Romeoville, IL 60446.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "JOHNSON MATTHEY CATALOG COMPANY, INC. d/b/a ALFA AESAR (“ALFA AESAR”); Nanophase Technologies Corporation (“NTC”)",
+      "label_clauses": [
+        "NTC",
+        "Nanophase Technologies Corporation",
+        "JOHNSON MATTHEY CATALOG COMPANY, INC.",
+        "d/b/a ALFA AESAR",
+        "ALFA AESAR"
+      ]
+    },
+    {
+      "contract": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2005-10-24",
+      "quote": "THIS AGREEMENT, dated as of October 24, 2005 is between JOHNSON MATTHEY CATALOG COMPANY, INC.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "10/24/05",
+      "label_clauses": [
+        "October 24, 2005"
+      ]
+    },
+    {
+      "contract": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2005-10-24",
+      "quote": "THIS AGREEMENT, dated as of October 24, 2005 is between JOHNSON MATTHEY CATALOG COMPANY, INC., a Delaware corporation, d/b/a",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Delaware",
+      "quote": "22. Governing Law. This Agreement shall be governed by and interpreted under and in accordance with the laws of the State of Delaware without regard to principles of conflicts of laws.",
+      "page": 10,
+      "reason": null,
+      "correct": true,
+      "label": "Delaware, Illinois",
+      "label_clauses": [
+        "This agreement shall be governed by and subject to the internal laws (exclusive of the conflicts of law provisions) and decisions of the courts of the State of Illinois",
+        "This Agreement shall be governed by and interpreted under and in accordance with the laws of the State of Delaware without regard to principles of conflicts of laws."
+      ]
+    },
+    {
+      "contract": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "In no event will Seller’s entire liability to Buyer, including any liability in the event the exclusive remedy set forth in this Agreement fails of its essential purpose, exceed the purchase price actually paid by Buyer for the products hereunder, or any defective portion thereof, whichever is the lesser amount.",
+      "quote": "In no event will Seller’s entire liability to Buyer, including any liability in the event the exclusive remedy set forth in this Agreement fails of its essential purpose, exceed the purchase price actually paid by Buyer for the products hereunder, or any defective portion thereof, whichever is the lesser amount.",
+      "page": 14,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "Seller shall not be liable for indirect, special, incidental or consequential damages arising under this Agreement or otherwise with respect to the sale of the products, including any lost revenues or profits, consequential and/or incidental damages, business interruption or damage to business reputation, regardless of the theory upon which any claim may be based, including any statutory causes of action or claims. In no event will Seller's entire liability to Buyer, including any liability in the event the exclusive remedy set forth in this Agreement fails of its essential purpose, exceed the purchase price actually paid by Buyer for the products hereunder, or any defective portion thereof, whichever is the lesser amount.",
+        "THE CORRECTION OF SUCH DEFECT BY REPAIR OR CREDITING ALFA AESAR'S ACCOUNT FOR THE COST OF THE PRODUCT IN THE MANNER SET FORTH ABOVE SHALL CONSTITUTE THE SOLE AND EXCLUSIVE REMEDY OF DISTRIBUTOR WITH RESPECT TO ANY WARRANTY GIVEN HEREIN RELATING TO ANY PRODUCT SOLD OR DELIVERED HEREUNDER.",
+        "SELLER EXPRESSLY DISCLAIMS ANY AND ALL LIABILITY TO BUYER FOR ANY CONSEQUENTIAL DAMAGES, DAMAGES FOR LOSS OF USE, LOSS OF PROFITS, INCOME, OR REVENUE, LOSS OF TIME OR INCONVENIENCE, LOSS OR DAMAGE TO ASSOCIATED EQUIPMENT, COST OF SUBSTITUTED OR REPLACEMENT EQUIPMENT, LOSS TO FACILITIES, LOSS OF CAPITAL, LOSS OF SERVICES OR ANY OTHER INCIDENTAL, CONSEQUENTIAL OR SPECIAL DAMAGE ARISING OUT OF THIS ORDER OR THE OPERATION, FUNCTION OR CHARACTERISTICS OF THE PRODUCTS PURCHASED HEREUNDER OR OTHERWISE PROVIDED BY SELLER. IN THE EVENT THAT PRODUCTS DO NOT SATISFY SPECIFICATIONS, THEY WILL BE REPLACED, AT SELLER'S OPTION, WITH PRODUCTS THAT DO SATISFY THE SPECIFICATIONS AT SELLER'S SOLE EXPENSE. SAID REPLACEMENT IS THE SOLE AND EXCLUSIVE REMEDY OF BUYER.",
+        "To the fullest extent permitted by law, the parties waive and relinquish any claims, demands, causes of action or recoveries for punitive damages, exemplary damages, or statutory damages."
+      ]
+    },
+    {
+      "contract": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "INGRAM MICRO INC.",
+        "NETGEAR, INC."
+      ],
+      "quote": "THIS AMENDMENT (the \"Amendment\") is entered into this 15th day of July 1998, by and between INGRAM MICRO INC. (\"Ingram\") and NETGEAR, INC. (\"Vendor\").",
+      "page": 2,
+      "reason": null,
+      "correct": true,
+      "label": "Ingram Micro (\"Distributor\"); NETGEAR, Inc. (\"NETGEAR\")",
+      "label_clauses": [
+        "Distributor",
+        "Ingram Micro",
+        "NETGEAR, Inc.",
+        "NETGEAR"
+      ]
+    },
+    {
+      "contract": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "1998-07-15",
+      "quote": "THIS AMENDMENT (the \"Amendment\") is entered into this 15th day of July 1998,",
+      "page": 2,
+      "reason": null,
+      "correct": false,
+      "label": "10/1/96",
+      "label_clauses": [
+        "October 1,1996"
+      ]
+    },
+    {
+      "contract": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "1996-03-01",
+      "quote": "NETGEAR and Distributor having previously entered into a Distributor Agreement (\"Agreement\") with an Effective Date of March 1,1996, now mutually agree to amend that Agreement as follows:",
+      "page": 2,
+      "reason": null,
+      "correct": false,
+      "label": "10/1/96",
+      "label_clauses": [
+        "October 1,1996"
+      ]
+    },
+    {
+      "contract": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "California",
+      "quote": "This Agreement, including its attachment and order acknowledgments under the\nAgreement, constitutes the entire agreement between Distributor and NETGEAR with\nrespect to the purchase, resale and distribution of the Products and is governed\nby the laws of the State of California except that body of law dealing with\nconflicts of law.",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "NUVEEN - REMARKETING AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Nuveen AMT-Free Municipal Credit Income Fund",
+        "Nuveen Fund Advisors, LLC",
+        "[●]"
+      ],
+      "quote": "This REMARKETING AGREEMENT, dated as of [●] (this “Agreement”), by and among Nuveen AMT-Free\nMunicipal Credit Income Fund, a closed-end investment company organized as a Massachusetts business trust (the “Fund”),\nNuveen Fund Advisors, LLC, a registered investment adviser and wholly-owned subsidiary of Nuveen Investments, Inc. (the\n“Investment Adviser”), and [●] (the “Remarketing Agent”).",
+      "page": 4,
+      "reason": null,
+      "correct": false,
+      "label": "Nuveen AMT-Free Municipal Credit Income Fund (“Fund”); Nuveen Fund Advisors, LLC; Nuveen Investments, Inc. (“Investment Adviser”); [●] (\"Remarketing Agent”)",
+      "label_clauses": [
+        "Fund",
+        "Nuveen AMT-Free Municipal Credit Income Fund",
+        "Investment Adviser",
+        "Remarketing Agent",
+        "Nuveen Fund Advisors, LLC",
+        "[●]"
+      ]
+    },
+    {
+      "contract": "NUVEEN - REMARKETING AGREEMENT",
+      "field": "agreement_date",
+      "status": "needs_review",
+      "value": null,
+      "quote": "Dated as of [●]",
+      "page": 1,
+      "reason": "empty_value",
+      "correct": true,
+      "label": "",
+      "label_clauses": [
+        "[●]"
+      ]
+    },
+    {
+      "contract": "NUVEEN - REMARKETING AGREEMENT",
+      "field": "effective_date",
+      "status": "needs_review",
+      "value": null,
+      "quote": "Dated as of [●]",
+      "page": 1,
+      "reason": "empty_value",
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "NUVEEN - REMARKETING AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "New York",
+      "quote": "Section 14. Governing Law. This Agreement shall be construed in accordance with and governed by the laws of the State\nof New York, except Section 25 below, which shall be construed in accordance with and governed by the laws of the\nCommonwealth of Massachusetts,",
+      "page": 16,
+      "reason": null,
+      "correct": false,
+      "label": "New York; Massachussets",
+      "label_clauses": [
+        "This Agreement shall be construed in accordance with and governed by the laws of the State of New York, except Section 25 below, which shall be construed in accordance with and governed by the laws of the Commonwealth of Massachusetts,<omitted>in each case without regard to conflict of laws principles that would require the application of the laws of another jurisdiction."
+      ]
+    },
+    {
+      "contract": "NUVEEN - REMARKETING AGREEMENT",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Oaktree Capital Management, L.P.",
+        "Oaktree Capital Management (International) Limited"
+      ],
+      "quote": "BETWEEN:\n(1)\nOaktree Capital Management, L.P. a Delaware limited partnership of 333 South Grand Avenue, 28th Floor, Los Angeles, CA 90071 (\"Oaktree\nUS\"); and\n(2)\nOaktree Capital Management (International) Limited, a private limited company (registered number 11311066) registered in England and Wales of\nVerde, 10 Bressenden Place, London, SW1E 5DH (the \"Sub-Advisor\").",
+      "page": 2,
+      "reason": null,
+      "correct": false,
+      "label": "Oaktree Capital Management. L.P. (\"Oaktree US\"); Oaktree Capital Management (International) Limited (\"Sub-Advisor\")",
+      "label_clauses": [
+        "Oaktree US",
+        "Oaktree Capital Management (International) Limited",
+        "Oaktree Capital Management, L.P.",
+        "Sub-Advisor"
+      ]
+    },
+    {
+      "contract": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2018-09-25",
+      "quote": "THIS SERVICES AGREEMENT (this “Agreement”) is made on 25 September 2018",
+      "page": 2,
+      "reason": null,
+      "correct": true,
+      "label": "9/25/18",
+      "label_clauses": [
+        "25 September 2018"
+      ]
+    },
+    {
+      "contract": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2018-09-25",
+      "quote": "The parties hereby agree that the Terminated Agreement shall terminate and cease to have effect for all purposes, and shall simultaneously be replaced\nby this Agreement, with effect from 25 September 2018 (the \"Effective Date\").",
+      "page": 2,
+      "reason": null,
+      "correct": true,
+      "label": "9/25/18",
+      "label_clauses": [
+        "25 September 2018"
+      ]
+    },
+    {
+      "contract": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "England and Wales",
+      "quote": "This Agreement is governed by the laws of England and Wales.",
+      "page": 6,
+      "reason": null,
+      "correct": true,
+      "label": "England and Wales, UK",
+      "label_clauses": [
+        "This Agreement is governed by the laws of England and Wales."
+      ]
+    },
+    {
+      "contract": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2",
+      "field": "parties",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": false,
+      "label": "Tribute Pharmaceuticals Inc. (\"Corporation\"); [] (\"Agent\"); [] (\"U.S. Affiliate\"); U.S. registered broker-dealer affiliate of the Agent",
+      "label_clauses": [
+        "Agent",
+        "U.S. Affiliate",
+        "[ ]",
+        "Tribute Pharmaceuticals Inc.",
+        "Corporation",
+        "U.S. registered broker-dealer affiliate of the Agen"
+      ]
+    },
+    {
+      "contract": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2",
+      "field": "agreement_date",
+      "status": "needs_review",
+      "value": null,
+      "quote": "Dated this day of , 2015.",
+      "page": 3,
+      "reason": "empty_value",
+      "correct": true,
+      "label": "[]/[]/2015",
+      "label_clauses": [
+        ", 2015."
+      ]
+    },
+    {
+      "contract": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2",
+      "field": "effective_date",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2",
+      "field": "governing_law",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "NETTAXI Online Communities, Inc.",
+        "Solutions Media, Inc."
+      ],
+      "quote": "This CO-BRANDING AGREEMENT (the \"Agreement\") is made and entered into as of\nNov  5,  1999, (the \"Effective Date\") by and between NETTAXI Online Communities,\nInc.,  a  Delaware  corporation with principal offices at 2165 S. Bascom Avenue,\nCampbell,  California  95008  (\"NETTAXI\"),  and  Solutions  Media,  Inc.,  dba\nSpinRecords.com a Delaware Corporation, with offices at 11440 West Barnardo Ct.,\nSuite  170,  San  Diego,  CA  32127  (\"SpinRecords.com\"  or  \"Client\").",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "NETTAXI Online Communities, Inc. (\"NETTAXI\"); Solutions Media, Inc.(dba SpinRecords.com, \"SpinRecords.com\" or \"Client\")",
+      "label_clauses": [
+        "NETTAXI",
+        "\"SpinRecords.com\"  or  \"Client\"",
+        "Solutions  Media,  Inc.,  dba SpinRecords.com",
+        "NETTAXI Online Communities, Inc."
+      ]
+    },
+    {
+      "contract": "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "1999-11-05",
+      "quote": "This CO-BRANDING AGREEMENT (the \"Agreement\") is made and entered into as of\nNov  5,  1999, (the \"Effective Date\") by and between NETTAXI Online Communities,",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "11/5/99",
+      "label_clauses": [
+        "Nov  5,  1999"
+      ]
+    },
+    {
+      "contract": "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "1999-11-05",
+      "quote": "This CO-BRANDING AGREEMENT (the \"Agreement\") is made and entered into as of\nNov  5,  1999, (the \"Effective Date\") by and between NETTAXI Online Communities,",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "11/5/99",
+      "label_clauses": [
+        "Nov  5,  1999"
+      ]
+    },
+    {
+      "contract": "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement",
+      "field": "governing_law",
+      "status": "needs_review",
+      "value": "California",
+      "quote": "This Agreement and any action related thereto shall be governed, controlled, interpreted and defined by and under the laws of the State of California and the United States, without regard to the conflicts of laws provisions thereof.",
+      "page": null,
+      "reason": "quote_not_found",
+      "correct": true,
+      "label": "California",
+      "label_clauses": [
+        "This Agreement and any action<omitted>related  thereto  shall  be governed, controlled, interpreted and defined by and under  the laws of the State of California and the United States, without regard to  the conflicts of laws provisions thereof."
+      ]
+    },
+    {
+      "contract": "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": false,
+      "label": "Yes",
+      "label_clauses": [
+        "EXCEPT AS SET FORTH IN SECTION 6 AND 7.1,              ------------------------ UNDER  NO  CIRCUMSTANCES  WILL  EITHER  PARTY  BE  LIABLE TO THE OTHER UNDER ANY CONTRACT,  STRICT  LIABILITY, NEGLIGENCE OR OTHER LEGAL OR EQUITABLE THEORY, FOR ANY  INCIDENTAL  OR CONSEQUENTIAL DAMAGES OR LOST PROFITS IN CONNECTION WITH THE SUBJECT  MATTER  OF  THIS  AGREEMENT."
+      ]
+    },
+    {
+      "contract": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "TOWN OF VINTON, VIRGINIA",
+        "ROANOKE GAS COMPANY"
+      ],
+      "quote": "TOWN OF VINTON, VIRGINIA, a Virginia municipal corporation (“Grantor”), and ROANOKE GAS COMPANY, a Virginia corporation (“Grantee”).",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "TOWN OF VINTON, VIRGINIA (\"Grantor\"); ROANOKE GAS COMPANY (\"Grantee\")",
+      "label_clauses": [
+        "TOWN OF VINTON, VIRGINIA",
+        "ROANOKE GAS COMPANY",
+        "Grantor",
+        "Grantee"
+      ]
+    },
+    {
+      "contract": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2015-11-17",
+      "quote": "THIS AGREEMENT (“Agreement”), made and entered into this 17th day of November, 2015, by and between the",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "11/17/15",
+      "label_clauses": [
+        "17th day of November, 2015"
+      ]
+    },
+    {
+      "contract": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2016-01-01",
+      "quote": "7. EFFECTIVE DATE. The effective date of the Franchise will be January 1, 2016.",
+      "page": 2,
+      "reason": null,
+      "correct": true,
+      "label": "1/1/16",
+      "label_clauses": [
+        "The effective date of the Franchise will be January 1, 2016."
+      ]
+    },
+    {
+      "contract": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+      "field": "governing_law",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Bravatek Technologies, Inc.",
+        "Sibannac, Inc."
+      ],
+      "quote": "Bravatek Technologies, Inc.\n \nSibannac, Inc.",
+      "page": 5,
+      "reason": null,
+      "correct": false,
+      "label": "Bravatek Solutions (\"Bravatek\"); Sibannac Inc. (\"COMPANY\")",
+      "label_clauses": [
+        "Bravatek Solutions, Inc.",
+        "COMPANY",
+        "Bravatek",
+        "Sibannac, Inc."
+      ]
+    },
+    {
+      "contract": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2017-11-30",
+      "quote": "This agreement is made and entered into this 30th day of November, 2017 by and between Bravatek Solutions, Inc., a corporation organized under",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "11/30/17",
+      "label_clauses": [
+        "30th day of November, 2017"
+      ]
+    },
+    {
+      "contract": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2017-11-30",
+      "quote": "This agreement is made and entered into this 30th day of November, 2017 by and between Bravatek Solutions, Inc., a corporation organized under",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Texas",
+      "quote": "This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas.",
+      "page": 4,
+      "reason": null,
+      "correct": true,
+      "label": "Texas",
+      "label_clauses": [
+        "This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas."
+      ]
+    },
+    {
+      "contract": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "EuroTel Bratislava a.s.",
+        "Sicap Ltd"
+      ],
+      "quote": "concluded between:                                                            EuroTel\nBratislava a.s., Stefanikova 17, PO Box 54, 838 01 Bratislava 38, Slovakia and\n        Sicap Ltd, Bernstrasse 34, 3072 Ostermundigen, Switzerland.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "EuroTel; Sicap Ltd",
+      "label_clauses": [
+        "EuroTel",
+        "Sicap Ltd"
+      ]
+    },
+    {
+      "contract": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2000-10-10",
+      "quote": "dated 10 October 2000",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2000-10-06",
+      "quote": "It shall be effective on 06 October 2000 and shall have a duration of two\n      years.",
+      "page": 8,
+      "reason": null,
+      "correct": true,
+      "label": "10/6/00",
+      "label_clauses": [
+        "It shall be effective on 06 October 2000 and shall have a duration of two       years."
+      ]
+    },
+    {
+      "contract": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "field": "governing_law",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": false,
+      "label": "Yes",
+      "label_clauses": [
+        "Sicap Ltd's liability for indirect loss, including consequential loss,       loss of profit, lost savings and loss caused by interruption of operations       is excluded."
+      ]
+    },
+    {
+      "contract": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "StartEngine Crowdfunding, Inc.",
+        "Solutions Vending International, Inc"
+      ],
+      "quote": "StartEngine Crowdfunding, Inc., a Delaware corporation (“Company”), and Solutions Vending International, Inc a ___ DE corporation (“Customer”\nor “you”).",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "StartEngine Crowdfunding, Inc. (\"Company\"); Solutions Vending International, Inc (\"Customer\", \"you\")",
+      "label_clauses": [
+        "Solutions Vending International, Inc",
+        "Company",
+        "\"Customer\" or \"you\"",
+        "StartEngine Crowdfunding, Inc."
+      ]
+    },
+    {
+      "contract": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2019-08-19",
+      "quote": "Date: 08/19/2019",
+      "page": 3,
+      "reason": null,
+      "correct": true,
+      "label": "8/19/19",
+      "label_clauses": [
+        "08/19/2019"
+      ]
+    },
+    {
+      "contract": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2019-08-19",
+      "quote": "Date: 08/19/2019",
+      "page": 3,
+      "reason": null,
+      "correct": true,
+      "label": "8/19/19",
+      "label_clauses": [
+        "This Services Agreement (\"Services Agreement\" or \"Agreement\") is entered into as of the date noted below (the \"Effective Date\") between StartEngine Crowdfunding, Inc., a Delaware corporation (\"Company\"), and Solutions Vending International, Inc a ___ DE corporation (\"Customer\" or \"you\").<omitted>08/19/2019"
+      ]
+    },
+    {
+      "contract": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+      "field": "governing_law",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Solar Tax Partners 1, LLC",
+        "Solar Power, Inc."
+      ],
+      "quote": "THIS OPERATIONS AND MAINTENANCE AGREEMENT (this “Agreement”) is made and entered into as of the latest date referenced on the \nsignature page below (the “Effective Date”), by and between Solar Tax Partners 1, LLC, a California limited liability company (“Owner”), and Solar \nPower, Inc. (“Service Provider”).",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "Solar Tax Partners 1, LLC (\"Owner\"); Solar Power, Inc. (\"Service Provider\"); (Owner and Service Provider are sometimes hereinafter referred to individually as a “Party” and collectively as  the “Parties\")",
+      "label_clauses": [
+        "Solar Power, Inc.",
+        "Owner",
+        "Service Provider",
+        "Owner and Service Provider are sometimes hereinafter referred to individually as a \"Party\" and collectively as  the \"Parties.",
+        "Solar Tax Partners 1, LLC"
+      ]
+    },
+    {
+      "contract": "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2009-12-11",
+      "quote": "Date: December 11, 2009",
+      "page": 9,
+      "reason": null,
+      "correct": true,
+      "label": "12/11/09",
+      "label_clauses": [
+        "December 11, 2009"
+      ]
+    },
+    {
+      "contract": "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2009-12-11",
+      "quote": "INTENDING TO BE LEGALLY BOUND, Owner and Service Provider have signed this Agreement through their duly authorized representatives \neffective as of the latest date set forth below.\n“OWNER:”\nDate: December 11, 2009",
+      "page": 9,
+      "reason": null,
+      "correct": true,
+      "label": "12/11/09",
+      "label_clauses": [
+        "December 11, 2009"
+      ]
+    },
+    {
+      "contract": "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "California",
+      "quote": "10.2 Governing Law. This Agreement will be governed by the laws of the State of California, without",
+      "page": 6,
+      "reason": null,
+      "correct": true,
+      "label": "California",
+      "label_clauses": [
+        "This Agreement will be governed by the laws of the State of California, without<omitted>giving effect to the conflicts of laws principles thereof."
+      ]
+    },
+    {
+      "contract": "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "The Victory Portfolios",
+        "Hartford Life Insurance Company"
+      ],
+      "quote": "The Victory Portfolios on behalf of those Funds listed on Schedule A,\nindividually and not jointly.\nBy:\n/s/ Kathleen A. Dennis\nTitle:\nKathleen A. Dennis\nPresident\nHartford Life Insurance Company",
+      "page": 9,
+      "reason": null,
+      "correct": true,
+      "label": "The Victory Portfolios (\"Trust\"); Hartford Life Insurance Co., Inc. (\"Administrator\")",
+      "label_clauses": [
+        "Administrator",
+        "The Victory Portfolios",
+        "Hartford Life Insurance Co., Inc.",
+        "Trust"
+      ]
+    },
+    {
+      "contract": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2004-09-28",
+      "quote": "IN WITNESS WHEREOF, the undersigned have executed this Agreement by their duly authorized officers as of this 28 day of September\n2004.",
+      "page": 9,
+      "reason": null,
+      "correct": true,
+      "label": "9/28/04",
+      "label_clauses": [
+        "9/28/2004"
+      ]
+    },
+    {
+      "contract": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2004-09-28",
+      "quote": "This Agreement is entered into as of 9/28/2004 by and among The Victory Portfolios (the “Trust”)",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Ohio",
+      "quote": "17. Governing Law. This Agreement shall be governed by and construed in accordance with the internal laws of the State of Ohio.",
+      "page": 8,
+      "reason": null,
+      "correct": true,
+      "label": "Ohio",
+      "label_clauses": [
+        "This Agreement shall be governed by and construed in accordance with the internal laws of the State of Ohio."
+      ]
+    },
+    {
+      "contract": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": false,
+      "label": "Yes",
+      "label_clauses": [
+        "In any event, neither party shall be liable for any special, consequential or incidental damages."
+      ]
+    },
+    {
+      "contract": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "NETWORK 1 FINANCIAL, INC.",
+        "Payment Data Systems, Inc."
+      ],
+      "quote": "THIS  AGREEMENT  is  entered  into  by  and  between  NETWORK  1 FINANCIAL, INC.\n(\"NETWORK  1\"),  a  Virginia Corporation with its principal place of business at\n1501  Farm  Credit  Drive,  Suite 1500, McLean, Virginia 22102-5004, and Payment\nData  Systems,  Inc.,  the  Affiliate Office (\"AFFILIATE\"), a Nevada Corporation",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "NETWORK  1 FINANCIAL, INC. (\"NETWORK  1\"); Payment Data  Systems,  Inc. (\"AFFILIATE\")",
+      "label_clauses": [
+        "Payment Data  Systems,  Inc.",
+        "AFFILIATE",
+        "NETWORK  1 FINANCIAL, INC.",
+        "NETWORK 1"
+      ]
+    },
+    {
+      "contract": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "field": "agreement_date",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": [
+        "________ day of ______________________, in the year ____________"
+      ]
+    },
+    {
+      "contract": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "field": "effective_date",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "field": "governing_law",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": false,
+      "label": "Virginia, Texas",
+      "label_clauses": [
+        "All  disputes  or  claims  by  Payment  Data  Systems hereunder  shall be resolved by arbitration in McLean, Virginia, pursuant to the rules of the American Arbitration Association.",
+        "All disputes or claims by NETWORK 1  hereunder shall be resolved by arbitration in San Antonio, Texas, pursuant to the  rules  of  the  American  Arbitration  Association."
+      ]
+    },
+    {
+      "contract": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    }
+  ]
+}

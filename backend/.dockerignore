@@ -1,0 +1,7 @@
+# Send only what the Dockerfile copies.
+*
+!requirements.txt
+!alembic.ini
+!alembic
+!app
+**/__pycache__

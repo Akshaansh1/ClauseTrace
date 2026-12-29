@@ -1,0 +1,76 @@
+# Ports are bound to 127.0.0.1, so only this computer can connect. Before opening them to others,
+# serve the site over HTTPS and set COOKIE_SECURE=true.
+
+x-backend: &backend
+  build: ./backend
+  environment:
+    DATABASE_URL: postgresql+psycopg://clausetrace:${POSTGRES_PASSWORD:-clausetrace}@db:5432/clausetrace
+    COOKIE_SECURE: ${COOKIE_SECURE:-false}
+    LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
+    LLM_REQUESTS_PER_MINUTE: ${LLM_REQUESTS_PER_MINUTE:-10}
+    GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+    MISTRAL_API_KEY: ${MISTRAL_API_KEY:-}
+    MISTRAL_MODEL: ${MISTRAL_MODEL:-mistral-small-2603}
+
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: clausetrace
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-clausetrace}
+      POSTGRES_DB: clausetrace
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - database:/var/lib/postgresql
+    healthcheck:
+      # -h checks the network port, which opens only after first-time setup has finished.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "clausetrace"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  migrate: # creates or updates the tables, then exits
+    <<: *backend
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    <<: *backend
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - uploads:/data/uploads
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s # while starting, check every second
+      start_interval: 1s
+    restart: unless-stopped
+
+  web:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+        restart: true # nginx looks up the API's address once, so follow it when it is replaced
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:8080/"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      start_interval: 1s
+    restart: unless-stopped
+
+volumes:
+  database:
+  uploads:

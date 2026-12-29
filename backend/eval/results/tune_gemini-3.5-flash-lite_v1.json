@@ -1,0 +1,789 @@
+{
+  "split": "tune",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v1",
+  "run_at": "2026-12-29T16:21:23+00:00",
+  "contracts": [
+    "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+    "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT",
+    "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+    "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+    "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2",
+    "Loop Industries, Inc. - Marketing Agreement",
+    "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT",
+    "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+    "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+    "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT"
+  ],
+  "summary": [
+    "| Field | Accuracy | Verified accuracy | Review rate | Missed clauses |",
+    "|---|---|---|---|---|",
+    "| parties | 9/10 (90%) | 9/10 (90%) | 0/10 (0%) | 0/10 (0%) |",
+    "| agreement_date | 8/10 (80%) | 6/7 (86%) | 3/10 (30%) | 0/9 (0%) |",
+    "| effective_date | 9/10 (90%) | 6/6 (100%) | 2/10 (20%) | 1/8 (12%) |",
+    "| governing_law | 9/10 (90%) | 8/8 (100%) | 0/10 (0%) | 1/9 (11%) |",
+    "| liability_cap | 8/10 (80%) | 6/6 (100%) | 0/10 (0%) | 2/8 (25%) |",
+    "| **all fields** | 43/50 (86%) | 35/37 (95%) | 5/50 (10%) | 4/44 (9%) |"
+  ],
+  "rows": [
+    {
+      "contract": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "NETWORKS ASSOCIATES, INC.",
+        "SOFTWARE.NET CORPORATION"
+      ],
+      "quote": "This Co-Hosting Agreement (the \"Agreement\") is made by and between\nNETWORKS ASSOCIATES, INC., a Delaware corporation, doing business as Network\nAssociates, Inc., with its principal place of business at 3965 Freedom Circle,\nSanta Clara, California 95054 (\"NAI\"), and SOFTWARE.NET CORPORATION, a Delaware\ncorporation, a.k.a. Beyond.com, with its principal place of business at 1195\nWest Fremont Avenue, Sunnyvale, California 94087 (\"Co-Host\").",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "NETWORKS ASSOCIATES, INC. (\"NAI\"); SOFTWARE.NET CORPORATION (\"a.k.a. Beyond.com\" or \"Co-Host\")",
+      "label_clauses": [
+        "NAI",
+        "Network Associates, Inc.",
+        "SOFTWARE.NET CORPORATION",
+        "NETWORKS ASSOCIATES, INC.",
+        "doing business as Network Associates, Inc.,",
+        "Co-Host",
+        "a.k.a. Beyond.com"
+      ]
+    },
+    {
+      "contract": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "1998-09-21",
+      "quote": "The Effective\nDate of this Agreement (herein called the \"Effective Date\") is September 21,\n1998.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "9/21/98",
+      "label_clauses": [
+        "9/21/98",
+        "September 21, 1998."
+      ]
+    },
+    {
+      "contract": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "1998-09-21",
+      "quote": "The Effective\nDate of this Agreement (herein called the \"Effective Date\") is September 21,\n1998.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "9/21/98",
+      "label_clauses": [
+        "The Effective Date of this Agreement (herein called the \"Effective Date\") is September 21, 1998."
+      ]
+    },
+    {
+      "contract": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "California",
+      "quote": "This Agreement will be governed and interpreted according to the laws\n          of the State of California, without reference to principles of\n          conflicts of laws.",
+      "page": 6,
+      "reason": null,
+      "correct": true,
+      "label": "California",
+      "label_clauses": [
+        "This Agreement will be governed and interpreted according to the laws           of the State of California, without reference to principles of           conflicts of laws."
+      ]
+    },
+    {
+      "contract": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "EXCEPT FOR CLAIMS UNDER SECTION 9 HEREOF, THE LIABILITY OF A PARTY TO THE OTHER FOR DIRECT DAMAGES SHALL NOT EXCEED FIFTEEN MILLION DOLLARS.",
+      "quote": "EXCEPT FOR CLAIMS UNDER SECTION 9 HEREOF, THE LIABILITY OF A PARTY TO THE OTHER FOR DIRECT DAMAGES SHALL NOT EXCEED FIFTEEN MILLION DOLLARS.",
+      "page": 5,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "EXCEPT FOR CLAIMS UNDER SECTION 9 HEREOF, THE      LIABILITY OF A PARTY TO THE OTHER FOR DIRECT DAMAGES SHALL NOT EXCEED      FIFTEEN MILLION DOLLARS."
+      ]
+    },
+    {
+      "contract": "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "BANK OF AMERICA CORPORATION",
+        "BANC OF AMERICA PREFERRED FUNDING CORPORATION"
+      ],
+      "quote": "BANK OF AMERICA CORPORATION\nBy: Ally Pecarro\nName: Ally Pecarro\nTitle: Attorney-in-fact\n\n\n\nBANC OF AMERICA PREFERRED FUNDING CORPORATION\nBy: Michael Jentis\nName: Michael Jentis\nTitle: Authorized Signatory",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "Bank of America Corporatino, Banc of America Preferred Funding Corporation",
+      "label_clauses": [
+        "BANK OF AMERICA CORPORATION",
+        "BANC OF AMERICA PREFERRED FUNDING CORPORATION"
+      ]
+    },
+    {
+      "contract": "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2020-04-07",
+      "quote": "Date: April 7, 2020",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "4/7/20",
+      "label_clauses": [
+        "April 7, 2020"
+      ]
+    },
+    {
+      "contract": "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2020-04-07",
+      "quote": "Date: April 7, 2020",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "4/7/20",
+      "label_clauses": [
+        "IN WITNESS WHEREOF, each party hereto, being duly authorized, has caused this agreement to be executed and effective as of the date set forth below.<omitted>April 7, 2020"
+      ]
+    },
+    {
+      "contract": "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT",
+      "field": "governing_law",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "MODUS MEDIA INTERNATIONAL",
+        "DRAGON SYSTEMS, INC."
+      ],
+      "quote": "MODUS MEDIA INTERNATIONAL\n                                LANDDROSTLAAN 51\n                                7327 GM APELDOORN\n                                 THE NETHERLANDS\n                               (HEREINAFTER \"MMI\")\nAND\nDRAGON SYSTEMS, INC.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "(Dragon Systems, Inc. (\"Dragon Systems\"); Modus Media International (\"MMI\")",
+      "label_clauses": [
+        "MMI",
+        "MODUS MEDIA INTERNATIONAL",
+        "DRAGON SYSTEMS",
+        "DRAGON SYSTEMS, INC."
+      ]
+    },
+    {
+      "contract": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+      "field": "agreement_date",
+      "status": "needs_review",
+      "value": null,
+      "quote": "EFFECTIVE AS OF (EFFECTIVE DATE)",
+      "page": 1,
+      "reason": "empty_value",
+      "correct": false,
+      "label": "1/19/98",
+      "label_clauses": [
+        "19 Jan. 1998"
+      ]
+    },
+    {
+      "contract": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+      "field": "effective_date",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": false,
+      "label": "1/19/98",
+      "label_clauses": [
+        "19 Jan. 1998"
+      ]
+    },
+    {
+      "contract": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+      "field": "governing_law",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": false,
+      "label": "Massachusetts; Netherlands",
+      "label_clauses": [
+        "Any lawsuit relating to any matter arising under this Agreement may be initiated in a State or Federal Court located in the Commonwealth of Massachusetts or in any court in the Netherlands having jurisdiction over the matter."
+      ]
+    },
+    {
+      "contract": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": false,
+      "label": "Yes",
+      "label_clauses": [
+        "MMI shall not be liable for indirect or consequential damages unless caused by intention or gross negligence."
+      ]
+    },
+    {
+      "contract": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Stallings Capital Group Consultants, Ltd., dba Bob Stallings Racing",
+        "GAINSCO, INC."
+      ],
+      "quote": "STALLINGS CAPITAL GROUP CONSULTANTS, LTD., DBA BOB \nSTALLINGS RACING\nGAINSCO, INC.",
+      "page": 6,
+      "reason": null,
+      "correct": true,
+      "label": "Stallings Capital Group  Consultants, Ltd. (\"Racing\"); GAINSCO, INC. (\"Sponser\")",
+      "label_clauses": [
+        "Sponsor",
+        "GAINSCO, INC.",
+        "Stallings Capital Group Consultants, Ltd.",
+        "Racing"
+      ]
+    },
+    {
+      "contract": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2010-01-01",
+      "quote": "This Sponsorship Agreement (the “Agreement”) is entered into effective January 1, 2010 by and between Stallings Capital Group",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "1/1/10",
+      "label_clauses": [
+        "January 1, 2010"
+      ]
+    },
+    {
+      "contract": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2010-01-01",
+      "quote": "This Sponsorship Agreement (the “Agreement”) is entered into effective January 1, 2010 by and between Stallings Capital Group",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "1/1/10",
+      "label_clauses": [
+        "January 1, 2010"
+      ]
+    },
+    {
+      "contract": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Texas",
+      "quote": "This Agreement shall be governed and construed in accordance with the internal laws of the State of Texas, without giving effect to \nprinciples of conflict of laws.",
+      "page": 6,
+      "reason": null,
+      "correct": true,
+      "label": "Texas",
+      "label_clauses": [
+        "This Agreement shall be governed and construed in accordance with the internal laws of the State of Texas, without giving effect to  principles of conflict of laws."
+      ]
+    },
+    {
+      "contract": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "Racing represents to the Sponsor that the Sponsor’s aggregate obligation hereunder will not exceed the amount of the sponsorship fee set forth in Section 3 hereof (or such lesser amount as is payable by the Sponsor in the event that this Agreement is terminated pursuant to Section 14 hereof), plus, if applicable, collection costs that may be reasonably incurred by Racing in a legal proceeding to collect all or any part thereof (the “Maximum Obligation”).",
+      "quote": "Racing represents to the Sponsor that the Sponsor’s aggregate obligation hereunder will not exceed the amount of the sponsorship fee set forth in Section 3 hereof (or such lesser amount as is payable by the Sponsor in the event that this Agreement is terminated pursuant to Section 14 hereof), plus, if applicable, collection costs that may be reasonably incurred by Racing in a legal proceeding to collect all or any part thereof (the “Maximum Obligation”).",
+      "page": 3,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "Racing represents to the Sponsor that the Sponsor's aggregate obligation hereunder  will not exceed the amount of the sponsorship fee set forth in Section 3 hereof (or such lesser amount as is payable by the Sponsor in the event  that this Agreement is terminated pursuant to Section 14 hereof), plus, if applicable, collection costs that may be reasonably incurred by Racing in  a legal proceeding to collect all or any part thereof (the \"Maximum Obligation\")."
+      ]
+    },
+    {
+      "contract": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Beijing SINA Internet Information Service Co., Ltd.",
+        "Shanghai SINA Leju Information Technology Co. Ltd."
+      ],
+      "quote": "Beijing SINA Internet Information Service Co., Ltd.\nBy:\nName:\nTitle:\nShanghai SINA Leju Information Technology Co. Ltd.",
+      "page": 2,
+      "reason": null,
+      "correct": true,
+      "label": "Beijing SINA Internet Information Service Co. (\"Beijing SINA\"); Shanghai SINA Leju Information Technology Co. Ltd. (\"SINA Leju\")",
+      "label_clauses": [
+        "Beijing SINA",
+        "Shanghai SINA Leju Information Technology Co. Ltd.",
+        "SINA Leju",
+        "Beijing SINA Internet Information Service Co."
+      ]
+    },
+    {
+      "contract": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2",
+      "field": "agreement_date",
+      "status": "needs_review",
+      "value": null,
+      "quote": "THIS MUTUAL TERMINATION AGREEMENT (“Termination Agreement”) is made and entered into this day of , 2009, by and between",
+      "page": 1,
+      "reason": "empty_value",
+      "correct": true,
+      "label": "[]/[]/2009",
+      "label_clauses": [
+        "day of , 2009"
+      ]
+    },
+    {
+      "contract": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2",
+      "field": "effective_date",
+      "status": "needs_review",
+      "value": null,
+      "quote": "THIS MUTUAL TERMINATION AGREEMENT (“Termination Agreement”) is made and entered into this day of , 2009, by and between",
+      "page": 1,
+      "reason": "empty_value",
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "PRC",
+      "quote": "3. This Termination Agreement shall be governed by the laws of the PRC, without regard to conflicts of law principles.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "People's Republic of China",
+      "label_clauses": [
+        "This Termination Agreement shall be governed by the laws of the PRC, without regard to conflicts of law principles."
+      ]
+    },
+    {
+      "contract": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "No",
+      "label_clauses": []
+    },
+    {
+      "contract": "Loop Industries, Inc. - Marketing Agreement",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Loop Industries, Inc.",
+        "Indorama Loop Technologies, LLC"
+      ],
+      "quote": "between Loop Industries, Inc., a Nevada corporation with a principal place of business at 480 Fernand-Poitras, Terrebonne,\nQuebec, Canada (“Loop”), and Indorama Loop Technologies, LLC, a Delaware limited liability company with a principal place of\nbusiness at [***] (“Joint Venture Company”)",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "Loop Industries, Inc. (\"Loop\"); Indorama Loop Technologies, LLC (\"Joint Venture Company”); Loop and Joint Venture Company (individually a \"Party, together they are the \"Parties\")",
+      "label_clauses": [
+        "each of Loop and Joint Venture Company is a \"Party\"; together they are the \"Parties\"",
+        "Loop",
+        "Indorama Loop Technologies, LLC",
+        "Joint Venture Company",
+        "Loop Industries, Inc."
+      ]
+    },
+    {
+      "contract": "Loop Industries, Inc. - Marketing Agreement",
+      "field": "agreement_date",
+      "status": "needs_review",
+      "value": null,
+      "quote": "This Marketing Agreement (this “Agreement”) is made and entered into as of September __, 2018 (the “Effective Date”),",
+      "page": 1,
+      "reason": "empty_value",
+      "correct": true,
+      "label": "09/[]/2018",
+      "label_clauses": [
+        "September __, 2018"
+      ]
+    },
+    {
+      "contract": "Loop Industries, Inc. - Marketing Agreement",
+      "field": "effective_date",
+      "status": "needs_review",
+      "value": null,
+      "quote": "This Marketing Agreement (this “Agreement”) is made and entered into as of September __, 2018 (the “Effective Date”),",
+      "page": 1,
+      "reason": "empty_value",
+      "correct": true,
+      "label": "09/[]/2018",
+      "label_clauses": [
+        "September __, 2018"
+      ]
+    },
+    {
+      "contract": "Loop Industries, Inc. - Marketing Agreement",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Delaware",
+      "quote": "7.4 Choice of Law. This Agreement shall be governed by and interpreted in accordance with the laws of the State of Delaware, United States of America, without reference to conflict-of-laws principles.",
+      "page": 10,
+      "reason": null,
+      "correct": true,
+      "label": "Delaware",
+      "label_clauses": [
+        "This Agreement shall be governed by and interpreted in accordance with the laws of the State of Delaware, United States of America, without reference to conflict-of-laws principles."
+      ]
+    },
+    {
+      "contract": "Loop Industries, Inc. - Marketing Agreement",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "JOINT VENTURE COMPANY’S TOTAL CUMULATIVE LIABILITY TO THE LOOP PARTIES WITH RESPECT TO A TRANSFERRED CONTRACT, IN ALL CIRCUMSTANCES AND REGARDLESS OF THE THEORY OF RECOVERY, SHALL BE LIMITED TO THE AMOUNT OF ACTUAL, DIRECT, AND DOCUMENTED DAMAGES THE APPLICABLE AUTHORIZED CUSTOMER ACTUALLY RECOVERS FROM THE LOOP PARTIES UNDER THE TRANSFERRED CONTRACT BASED SOLELY ON JOINT VENTURE COMPANY’S BREACH OF SUCH TRANSFERRED CONTRACT.",
+      "quote": "JOINT VENTURE COMPANY’S TOTAL CUMULATIVE LIABILITY TO THE LOOP PARTIES WITH RESPECT TO A TRANSFERRED CONTRACT, IN ALL CIRCUMSTANCES AND REGARDLESS OF THE THEORY OF RECOVERY, SHALL BE LIMITED TO THE AMOUNT OF ACTUAL, DIRECT, AND DOCUMENTED DAMAGES THE APPLICABLE AUTHORIZED CUSTOMER ACTUALLY RECOVERS FROM THE LOOP PARTIES UNDER THE TRANSFERRED CONTRACT BASED SOLELY ON JOINT VENTURE COMPANY’S BREACH OF SUCH TRANSFERRED CONTRACT.",
+      "page": 5,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "JOINT VENTURE COMPANY'S TOTAL CUMULATIVE LIABILITY TO THE LOOP PARTIES WITH RESPECT TO A TRANSFERRED CONTRACT, IN ALL CIRCUMSTANCES AND REGARDLESS OF THE THEORY OF RECOVERY, SHALL BE LIMITED TO THE AMOUNT OF ACTUAL, DIRECT, AND DOCUMENTED DAMAGES THE APPLICABLE AUTHORIZED CUSTOMER ACTUALLY RECOVERS FROM THE LOOP PARTIES UNDER THE TRANSFERRED CONTRACT BASED SOLELY ON JOINT VENTURE COMPANY'S BREACH OF SUCH TRANSFERRED CONTRACT.",
+        "IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE OTHER UNDER THIS AGREEMENT OR OTHERWISE FOR CONSEQUENTIAL, SPECIAL, INCIDENTAL, EXEMPLARY, STATUTORY, OR PUNITIVE DAMAGES ARISING OUT OF OR RELATED TO THIS AGREEMENT."
+      ]
+    },
+    {
+      "contract": "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "PFS Funds",
+        "Potomac Fund Management, Inc."
+      ],
+      "quote": "AGREEMENT dated as of June 24, 2020, between PFS Funds (the “Trust”), a Massachusetts business trust, and Potomac Fund\nManagement, Inc. (the “Adviser”), a Florida Corporation.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "PFS Funds (\"Trust\"); Potomac Fund Management, Inc. (\"Adviser\")",
+      "label_clauses": [
+        "PFS Funds",
+        "Adviser",
+        "Potomac Fund Management, Inc.",
+        "Trust"
+      ]
+    },
+    {
+      "contract": "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2020-06-24",
+      "quote": "AGREEMENT dated as of June 24, 2020, between PFS Funds (the “Trust”), a Massachusetts business trust, and Potomac Fund\nManagement, Inc. (the “Adviser”), a Florida Corporation.",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "6/24/20",
+      "label_clauses": [
+        "June 24, 2020"
+      ]
+    },
+    {
+      "contract": "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2020-06-24",
+      "quote": "AGREEMENT dated as of June 24, 2020, between PFS Funds (the “Trust”), a Massachusetts business trust, and Potomac Fund",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "6/24/20",
+      "label_clauses": [
+        "June 24, 2020"
+      ]
+    },
+    {
+      "contract": "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Massachusetts",
+      "quote": "This Agreement shall be construed and enforced in accordance with and governed by the laws of the State of Massachusetts.",
+      "page": 3,
+      "reason": null,
+      "correct": true,
+      "label": "Massachusetts",
+      "label_clauses": [
+        "This Agreement shall be construed and enforced in accordance with and governed by the laws of the State of Massachusetts."
+      ]
+    },
+    {
+      "contract": "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT",
+      "field": "liability_cap",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": false,
+      "label": "Yes",
+      "label_clauses": [
+        "Except as may otherwise be required by the Act or the rules thereunder, neither the Adviser nor its directors, officers, employees, shareholders, agents, control persons or affiliates of any thereof (collectively, the \"Adviser Employees\") shall be subject to any liability for, or any damages, expenses or losses incurred by the Trust in connection with any error of judgment, mistake of law, any act or omission in connection with or arising out of any services rendered under or payments made pursuant to this Agreement or any other matter to which this Agreement relates, except by reason of willful misfeasance, bad faith or gross negligence on the part of any such persons in the performance of the duties of the Adviser under this Agreement or by reason of reckless disregard by any of such persons of the obligations and duties of the Adviser under this Agreement. Any person, even though also a director, officer, employee, shareholder or agent of the Adviser, who may be or become a trustee, officer, employee or agent of the Trust, shall be deemed, when rendering services to the Trust or<omitted>acting on any business of the Trust (other than services or business in connection with the Adviser's duties hereunder), to be rendering such services to or acting solely for the Trust and not as a director, officer, employee, shareholder or agent, or one under the control or direction of the Adviser, even though paid by it."
+      ]
+    },
+    {
+      "contract": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Tri City National Bank",
+        "Marshall & Ilsley Corporation"
+      ],
+      "quote": "This Outsourcing Agreement (\"Agreement\") is made as of the 16th day of\nFebruary, 1998, by and between Tri City National Bank, a Wisconsin\ncorporation (including its Affiliates, \"Customer\") and Marshall & Ilsley\nCorporation, a Wisconsin corporation, acting through its division, M&I Data\nServices (\"M&I\").",
+      "page": 3,
+      "reason": null,
+      "correct": true,
+      "label": "Tri City National Bank (\"Customer\"); Marshall & Ilsley Corporation (\"M&I\")",
+      "label_clauses": [
+        "Customer",
+        "Marshall & Ilsley Corporation",
+        "M&I",
+        "Tri City National Bank"
+      ]
+    },
+    {
+      "contract": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "1998-02-16",
+      "quote": "This Outsourcing Agreement (\"Agreement\") is made as of the 16th day of\nFebruary, 1998, by and between Tri City National Bank, a Wisconsin\ncorporation (including its Affiliates, \"Customer\") and Marshall & Ilsley\nCorporation, a Wisconsin corporation, acting through its division, M&I Data\nServices (\"M&I\").",
+      "page": 3,
+      "reason": null,
+      "correct": true,
+      "label": "2/16/98",
+      "label_clauses": [
+        "16th day of February, 1998"
+      ]
+    },
+    {
+      "contract": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "1998-02-16",
+      "quote": "\"Effective Date\" shall mean February 16, 1998.",
+      "page": 3,
+      "reason": null,
+      "correct": true,
+      "label": "2/16/98",
+      "label_clauses": [
+        "\"Effective Date\" shall mean February 16, 1998"
+      ]
+    },
+    {
+      "contract": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Wisconsin",
+      "quote": "22.1 Governing Law.  The validity, construction and interpretation of\nthis Agreement and the rights and duties of the parties hereto shall be\ngoverned by the internal laws of the State of Wisconsin, excluding its\nprinciples of conflict of laws.",
+      "page": 19,
+      "reason": null,
+      "correct": true,
+      "label": "Wisconsin",
+      "label_clauses": [
+        "The validity, construction and interpretation of this Agreement and the rights and duties of the parties hereto shall be governed by the internal laws of the State of Wisconsin, excluding its principles of conflict of laws."
+      ]
+    },
+    {
+      "contract": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "Notwithstanding any provision in this Agreement, M&I's total liability under this Agreement shall not exceed payments made to M&I by Customer under this Agreement during the three (3) months prior to the event.",
+      "quote": "Notwithstanding any provision in this Agreement, M&I's total liability under this Agreement shall not exceed payments made to M&I by Customer under this Agreement during the three (3) months prior to the event.",
+      "page": 13,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "Neither Customer nor M&I shall be liable for, nor will the measure of any damages in any event include, any indirect, incidental, punitive, special or consequential damages or amounts for loss of income, profits or savings arising out of or relating to performance or non-performance under this Agreement.",
+        "Notwithstanding any provision in the Agreement to the contrary, M&I's liability to Customer for claims arising out of the ACH Services performed by M&I pursuant to this Section 6.5 shall be limited to errors and omissions which are caused solely by M&I's gross negligence or willful misconduct and which cannot be remedied through the processing of appropriate corrected ACH Entry(ies).",
+        "Notwithstanding any provision in this Agreement, M&I's total liability under this Agreement shall not exceed payments made to M&I by Customer under this Agreement during the three (3) months prior to the event.",
+        "Customer and M&I shall be liable to the other only for direct damages arising out of or relating to their respective performance or non-performance of obligations under this Agreement; provided, however, that the following shall be considered direct damages for the purposes of this Agreement:\n\n          A.   Costs of recreating or reloading any of Customer's information that is lost or damaged;\n\n          B.   Costs of implementing a work-around in respect of a failure to provide the Services;\n\n          C.   Costs of replacing lost or damaged equipment, software, and materials;\n\n          D.   Costs and expenses incurred by Customer to correct errors in software maintenance and enhancements provided as part of the Services;\n\n          E.   Costs and expenses incurred by Customer to procure the Services from an alternate source, to the extent in excess of M&I's charges under this Agreement; and\n\n          F.   Straight time, overtime, or related expenses incurred by Customer, including overhead allocations of Customer for Customer's employees, wages and salaries of additional employees, travel expenses, overtime expenses, telecommunication charges, and similar charges, due to failure of M&I to provide the Services or incurred in connection with subsections (A) through (E) above, to the extent that such straight time, overtime, or related expenses exceed what Customer would have paid to M&I if M&I were providing the Services, and limited to the amount that M&I would have paid to Customer under subsection (E) above if Customer chose to procure the Services from an alternate source."
+      ]
+    },
+    {
+      "contract": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Ultragenyx Pharmaceutical Inc",
+        "CREMER OLEO GmbH & Co KG"
+      ],
+      "quote": "Ultragenyx Pharmaceutical Inc\nCREMER OLEO GmbH & Co KG",
+      "page": 6,
+      "reason": null,
+      "correct": true,
+      "label": "Cremer Oleo GmbH & Co KG (\"Cremer\"); Ultragenyx Pharmaceutical Inc. (\"Ultragenyx\")",
+      "label_clauses": [
+        "Ultragenyx Pharmaceutical Inc",
+        "Cremer",
+        "Ultragenyx",
+        "CREMER OLEO GmbH & Co KG"
+      ]
+    },
+    {
+      "contract": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2012-11-19",
+      "quote": "Hamburg, November 19th, 2012",
+      "page": 6,
+      "reason": null,
+      "correct": true,
+      "label": "11/19/12",
+      "label_clauses": [
+        "November 19t h, 2012"
+      ]
+    },
+    {
+      "contract": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+      "field": "effective_date",
+      "status": "not_found",
+      "value": null,
+      "quote": null,
+      "page": null,
+      "reason": null,
+      "correct": true,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "Federal Republic of Germany",
+      "quote": "The laws of the Federal Republic of Germany shall apply to the Agreement and any legal relations thereof, especially any purchase order, between Cremer and Ultragenyx shall be governed by that law.",
+      "page": 5,
+      "reason": null,
+      "correct": true,
+      "label": "Federal Republic of Germany",
+      "label_clauses": [
+        "The laws of the Federal Republic of Germany shall apply to the Agreement and any legal relations thereof, especially any purchase order, between Cremer and Ultragenyx shall be governed by that law."
+      ]
+    },
+    {
+      "contract": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "Cremer’s liability arising from this Agreement is limited to intentional misconduct or gross negligence.",
+      "quote": "Cremer’s liability arising from this Agreement is limited to intentional misconduct or gross negligence.",
+      "page": 4,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "NEITHER PARTY MAY CLAIM AND NEITHER PARTY IS LIABLE FOR CLAIMS FOR INDIRECT DAMAGES AND LOSSES, SUCH AS SPECIAL OR CONSEQUENTIAL LOSS OR DAMAGE, ANY LOSS OF ACTUAL OR ANTICIPATED PROFIT, OR REVENUE, ANTICIPATED SAVINGS OR BUSINESS OR DAMAGE TO GOODWILL OR BRAND EQUITY, ARE EXCLUDED.",
+        "Cremer's liability arising from this Agreement is limited to intentional misconduct or gross negligence."
+      ]
+    },
+    {
+      "contract": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+      "field": "parties",
+      "status": "verified",
+      "value": [
+        "Whitesmoke Inc.",
+        "Google Inc"
+      ],
+      "quote": "is made by and between Whitesmoke Inc., with registered offices/principle place of business at 501 Silverside Road, Suite 105, \nWilmington DE 19809, USA, (“Distributor”), and Google Inc whose principle place of business is at 1600 Amphitheatre Parkway, Mountain View, \nCA 94043, USA (“Google”).",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "Whitesmoke Inc. (\"Distributor\"); Google Inc (\"Google\")",
+      "label_clauses": [
+        "Google",
+        "Google Inc",
+        "Distributor",
+        "Whitesmoke Inc."
+      ]
+    },
+    {
+      "contract": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+      "field": "agreement_date",
+      "status": "verified",
+      "value": "2011-08-01",
+      "quote": "This Promotion and Distribution Agreement including all exhibits (collectively referred to as the “Agreement”), effective as of 1 August 2011 (the \n“Effective Date”), is made by and between Whitesmoke Inc., with registered offices/principle place of business at 501 Silverside Road, Suite 105, \nWilmington DE 19809, USA, (“Distributor”), and Google Inc whose principle place of business is at 1600 Amphitheatre Parkway, Mountain View, \nCA 94043, USA (“Google”).",
+      "page": 1,
+      "reason": null,
+      "correct": false,
+      "label": "",
+      "label_clauses": []
+    },
+    {
+      "contract": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+      "field": "effective_date",
+      "status": "verified",
+      "value": "2011-08-01",
+      "quote": "This Promotion and Distribution Agreement including all exhibits (collectively referred to as the “Agreement”), effective as of 1 August 2011 (the \n“Effective Date”), is made by and between Whitesmoke Inc., with registered offices/principle place of business at 501 Silverside Road, Suite 105, \nWilmington DE 19809, USA, (“Distributor”), and Google Inc whose principle place of business is at 1600 Amphitheatre Parkway, Mountain View, \nCA 94043, USA (“Google”).",
+      "page": 1,
+      "reason": null,
+      "correct": true,
+      "label": "8/1/11",
+      "label_clauses": [
+        "1 August 2011"
+      ]
+    },
+    {
+      "contract": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+      "field": "governing_law",
+      "status": "verified",
+      "value": "English",
+      "quote": "11.10 \nGoverning Law. This Agreement is governed by English law and the parties submit to the exclusive jurisdiction of the English courts in",
+      "page": 14,
+      "reason": null,
+      "correct": true,
+      "label": "England",
+      "label_clauses": [
+        "This Agreement is governed by English law and the parties submit to the exclusive jurisdiction of the English courts in  relation to any dispute (contractual or non-contractual) concerning this Agreement save that either party may apply to any court for an  injunction or other relief to protect its Intellectual Property Rights."
+      ]
+    },
+    {
+      "contract": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+      "field": "liability_cap",
+      "status": "verified",
+      "value": "Subject to Clauses 9.1 and 9.2, each party’s total liability under or in connection with this Agreement (whether in contract, tort or \notherwise) arising in any Contract Year is limited to the greater of:\n(a) \n[ * ] Euros ([ * ] Euros); and\n(b) \n[ * ]% of the total payment due to the Distributor in the relevant Contract Year pursuant to Clause 4 (Payment Terms).",
+      "quote": "Subject to Clauses 9.1 and 9.2, each party’s total liability under or in connection with this Agreement (whether in contract, tort or \notherwise) arising in any Contract Year is limited to the greater of:\n(a) \n[ * ] Euros ([ * ] Euros); and\n(b) \n[ * ]% of the total payment due to the Distributor in the relevant Contract Year pursuant to Clause 4 (Payment Terms).",
+      "page": 11,
+      "reason": null,
+      "correct": true,
+      "label": "Yes",
+      "label_clauses": [
+        "Notwithstanding anything to the contrary, in no event shall the [ * ] paid or payable to Distributor by Google pursuant to Clause 4.1  (Payments) exceed the [ * ].",
+        "The foregoing Clauses 10.1 to 10.5 states the parties' entire liability and exclusive remedy with respect to infringement of a third party's  Intellectual Property Rights.",
+        "Subject to Clauses 9.1 and 9.2, neither party shall be liable under this Agreement (whether in contract, tort or otherwise) for any:\n\n  (a) loss of anticipated savings;\n\n  (b) loss of business opportunity (which for the avoidance of doubt shall not include loss of advertising revenue);\n\n  (c) loss of or corruption of data;\n\n  (d) loss or damage resulting from third party claims; or\n\n  (e) indirect or consequential losses;\n     suffered or incurred by the other party (whether or not such losses were within the contemplation of the parties at the date of this  Agreement).",
+        "Subject to Clauses 9.1 and 9.2, each party's total liability under or in connection with this Agreement (whether in contract, tort or  otherwise) arising in any Contract Year is limited to the greater of:\n\n  (a) [ * ] Euros ([ * ] Euros); and\n\n  (b) [ * ]% of the total payment due to the Distributor in the relevant Contract Year pursuant to Clause 4 (Payment Terms)."
+      ]
+    }
+  ]
+}
