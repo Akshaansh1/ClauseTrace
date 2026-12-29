@@ -3,6 +3,9 @@
 ClauseTrace reads a contract PDF, extracts five key facts, and links every value to the exact
 clause it came from. A quote that is not in the contract is never marked as verified.
 
+**Live site:** <https://clausetrace-prl3.onrender.com>. You need an invite code to create an account.
+After a quiet period, the first visit takes about a minute while the free server wakes up.
+
 ![The review page: each value beside its source clause, with two fields flagged for review](docs/review-page.png)
 
 *A made-up contract with scripted answers, not real AI output, to show each kind of result: the "Texas"
